@@ -1,0 +1,4 @@
+method,mean_training_time_sec,total_upload_bytes,total_download_bytes
+Standalone,14.546806014447727,0,0.0
+PFTL,60.231360385042024,783750,
+FedProto,115.08527715092694,782430,0.0

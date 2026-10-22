@@ -1,0 +1,12 @@
+seed,accuracy,macro_f1,collapse,source_file
+5,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_5/final_metrics.csv
+12,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_12/final_metrics.csv
+17,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_17/final_metrics.csv
+32,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_32/final_metrics.csv
+45,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_45/final_metrics.csv
+77,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_77/final_metrics.csv
+101,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_101/final_metrics.csv
+123,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_123/final_metrics.csv
+190,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_190/final_metrics.csv
+308,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_308/final_metrics.csv
+999,0.3333333333333333,0.1666666666666666,True,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/fedproto_logs/client1_mlp/seed_999/final_metrics.csv
