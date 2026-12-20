@@ -1,0 +1,43 @@
+name: PFTL Docker Reproducibility Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  docker-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    steps:
+      - name: Check runner architecture
+        run: uname -m
+
+      - name: Check disk space
+        run: df -h
+
+      - name: Pull published Docker image
+        run: docker pull azizhalq/pftl-phase2:latest
+
+      - name: Verify TensorFlow
+        run: |
+          docker run --rm \
+            azizhalq/pftl-phase2:latest \
+            /opt/venvs/aligned/bin/python -c \
+            "import tensorflow as tf; print(tf.__version__); print(tf.reduce_sum(tf.ones([2,2])).numpy())"
+
+      - name: Verify Python dependencies
+        run: |
+          docker run --rm \
+            azizhalq/pftl-phase2:latest \
+            /opt/venvs/aligned/bin/python -m pip check
+
+      - name: Verify Experiment 4 fixed splits
+        run: |
+          docker run --rm \
+            azizhalq/pftl-phase2:latest \
+            bash -c '
+              for i in 1 2 3 4 5; do
+                test -f /opt/PFTL_2/phase_two/Experiment4/splits_revised1000_fixed42/client$i/indices.npz || exit 1
+                echo "Client $i: fixed split found"
+              done
+            '
