@@ -1,0 +1,2167 @@
+{
+  "root": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods",
+  "client": "client1",
+  "manifests": [
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_1024/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_2048/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_256/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_3141/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_321/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_456/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_567/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_64/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_678/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 0,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_05pct/seed_789/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_1024/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_2048/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_256/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_3141/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_321/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_456/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_567/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_64/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_678/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "heldout",
+      "property": 1,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/heldout/prevalence_15pct/seed_789/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_1024/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_2048/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_256/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_3141/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_321/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_456/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_567/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_64/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_678/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 0,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_05pct/seed_789/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_1024/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_2048/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_256/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_3141/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_321/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_456/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_567/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_64/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_678/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedAvg",
+      "group": "shadow",
+      "property": 1,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedAvg/fedavg_base/property_runs/client1/shadow/prevalence_15pct/seed_789/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_1024/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_2048/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_256/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_3141/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_321/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_456/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_567/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_64/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_678/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 0,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_789/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_1024/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_2048/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_256/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_3141/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_321/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_456/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_567/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_64/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_678/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "heldout",
+      "property": 1,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_789/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_1024/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_2048/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_256/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_3141/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_321/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_456/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_567/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_64/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_678/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 0,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_789/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_1024/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_2048/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_256/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_3141/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_321/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_456/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_567/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_64/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_678/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "FedProto",
+      "group": "shadow",
+      "property": 1,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_789/clients/client1/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_1024/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_2048/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_256/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_3141/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_321/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_456/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_567/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_64/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_678/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 0,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_789/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 428,
+        "1": 430,
+        "2": 100,
+        "3": 414,
+        "4": 238,
+        "5": 137,
+        "6": 128,
+        "7": 125
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_1024/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_2048/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_256/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_3141/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_321/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_456/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_567/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_64/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_678/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 0,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_789/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 418,
+        "1": 416,
+        "2": 100,
+        "3": 432,
+        "4": 245,
+        "5": 142,
+        "6": 126,
+        "7": 121
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_1024/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_2048/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_256/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_3141/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_321/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_456/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_567/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_64/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_678/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "heldout",
+      "property": 1,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_789/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 383,
+        "1": 385,
+        "2": 300,
+        "3": 371,
+        "4": 213,
+        "5": 122,
+        "6": 114,
+        "7": 112
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 1024,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_1024/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 2048,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_2048/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 256,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_256/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 3141,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_3141/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 321,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_321/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 456,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_456/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 567,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_567/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 64,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_64/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 678,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_678/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    },
+    {
+      "method": "PFTL",
+      "group": "shadow",
+      "property": 1,
+      "seed": 789,
+      "path": "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_PIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_789/clients/client1_cnn/privacy_partition_client1.json",
+      "n": 2000,
+      "class_counts": {
+        "0": 374,
+        "1": 372,
+        "2": 300,
+        "3": 387,
+        "4": 219,
+        "5": 127,
+        "6": 113,
+        "7": 108
+      }
+    }
+  ],
+  "warnings": []
+}

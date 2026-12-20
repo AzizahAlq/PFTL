@@ -1,0 +1,113 @@
+==========================================
+PFTL Homogeneous Property Inference
+==========================================
+Job ID: 24693
+Node: issnode6
+Python: /nfs/aalqahtani/venv314/bin/python
+TensorFlow execution: CPU only
+Target client: Client 1
+Aggregation: Mean
+Gate: ON
+Rounds: 50
+Split seed: 42
+Seeds: 64 256 321 456 567 678 789 1024 2048 3141
+Stage: 1
+Started: Fri Dec 11 05:18:42 PM +03 2026
+==========================================
+Python: 3.14.4 (main, Apr 14 2026, 14:26:14) [Clang 22.1.3 ]
+NumPy: 2.5.5
+TensorFlow: 2.22.0
+Available GPUs: []
+==========================================
+Experiment 5B - Stage 1
+Aggregation: mean
+Gate: gate_on
+Seeds: 64 256 321 456 567 678 789 1024 2048 3141
+==========================================
+
+Stage=1 seed=64 group=shadow property=0
+
+Stage=1 seed=64 group=shadow property=1
+
+Stage=1 seed=64 group=heldout property=0
+
+Stage=1 seed=64 group=heldout property=1
+
+Stage=1 seed=256 group=shadow property=0
+
+Stage=1 seed=256 group=shadow property=1
+
+Stage=1 seed=256 group=heldout property=0
+
+Stage=1 seed=256 group=heldout property=1
+
+Stage=1 seed=321 group=shadow property=0
+
+Stage=1 seed=321 group=shadow property=1
+
+Stage=1 seed=321 group=heldout property=0
+
+Stage=1 seed=321 group=heldout property=1
+
+Stage=1 seed=456 group=shadow property=0
+
+Stage=1 seed=456 group=shadow property=1
+
+Stage=1 seed=456 group=heldout property=0
+
+Stage=1 seed=456 group=heldout property=1
+
+Stage=1 seed=567 group=shadow property=0
+
+Stage=1 seed=567 group=shadow property=1
+
+Stage=1 seed=567 group=heldout property=0
+
+Stage=1 seed=567 group=heldout property=1
+
+Stage=1 seed=678 group=shadow property=0
+
+Stage=1 seed=678 group=shadow property=1
+
+Stage=1 seed=678 group=heldout property=0
+
+Stage=1 seed=678 group=heldout property=1
+
+Stage=1 seed=789 group=shadow property=0
+
+Stage=1 seed=789 group=shadow property=1
+
+Stage=1 seed=789 group=heldout property=0
+
+Stage=1 seed=789 group=heldout property=1
+
+Stage=1 seed=1024 group=shadow property=0
+
+Stage=1 seed=1024 group=shadow property=1
+
+Stage=1 seed=1024 group=heldout property=0
+
+Stage=1 seed=1024 group=heldout property=1
+
+Stage=1 seed=2048 group=shadow property=0
+
+Stage=1 seed=2048 group=shadow property=1
+
+Stage=1 seed=2048 group=heldout property=0
+
+Stage=1 seed=2048 group=heldout property=1
+
+Stage=1 seed=3141 group=shadow property=0
+
+Stage=1 seed=3141 group=shadow property=1
+
+Stage=1 seed=3141 group=heldout property=0
+
+Stage=1 seed=3141 group=heldout property=1
+
+==========================================
+Stage 1 finished
+Successful launcher returns: 0
+Failed/incomplete: 40
+Expected configurations: 40
+==========================================

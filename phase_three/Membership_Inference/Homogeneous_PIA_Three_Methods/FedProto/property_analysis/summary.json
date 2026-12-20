@@ -1,0 +1,21 @@
+{
+  "roc_auc": 1.0,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "confusion_matrix": [
+    [
+      10,
+      0
+    ],
+    [
+      0,
+      10
+    ]
+  ],
+  "n_shadow": 20,
+  "n_heldout": 20,
+  "first_rounds": 5,
+  "caveat": "Class counts are explicitly shared by FedProto; 5% versus 15% may be trivially identifiable from counts."
+}

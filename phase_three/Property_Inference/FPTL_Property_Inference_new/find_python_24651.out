@@ -1,0 +1,15 @@
+NODE: issnode8
+Available Python commands:
+python is /nfs/aalqahtani/venv/bin/python
+python3 is /nfs/aalqahtani/venv/bin/python3
+python3 is /usr/bin/python3
+python3 is /bin/python3
+python3.12 is /nfs/aalqahtani/venv/bin/python3.12
+Python installations:
+lrwxrwxrwx 1 root root      10 Mar 21  2026 /usr/bin/python3 -> python3.14
+lrwxrwxrwx 1 root root      17 Mar 21  2026 /usr/bin/python3-config -> python3.14-config
+-rwxr-xr-x 1 root root    2116 Dec  6  2025 /usr/bin/python3-unidiff
+-rwxr-xr-x 1 root root 7477160 Aug 20 13:41 /usr/bin/python3.14
+lrwxrwxrwx 1 root root      34 Aug 20 13:41 /usr/bin/python3.14-config -> x86_64-linux-gnu-python3.14-config
+Conda availability:
+Environment modules:

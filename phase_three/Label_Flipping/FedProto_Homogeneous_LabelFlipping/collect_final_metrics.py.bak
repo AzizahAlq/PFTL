@@ -1,0 +1,103 @@
+
+from pathlib import Path
+import pandas as pd
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent
+RESULTS = ROOT / "results"
+OUT = ROOT / "analysis"
+OUT.mkdir(exist_ok=True)
+
+AGGS = ["mean", "median", "trimmed_mean"]
+SEEDS = [64, 256, 321, 456, 567, 678, 789, 1024, 2048, 3141]
+METRICS = ["accuracy", "macro_precision", "macro_recall", "macro_f1"]
+
+rows = []
+manifest = []
+
+for agg in AGGS:
+    for attack in range(4):
+        for seed in SEEDS:
+            run = RESULTS / agg / f"attack_{attack}of9" / f"seed_{seed}"
+            current = []
+            errors = []
+
+            for i in range(1, 10):
+                client = f"client{i}"
+                path = run / client / f"{client}_final_metrics.csv"
+
+                try:
+                    df = pd.read_csv(path)
+
+                    if len(df) != 1:
+                        raise ValueError("Expected one final-metrics row")
+
+                    required = {"seed", "client_id", *METRICS}
+                    if not required.issubset(df.columns):
+                        raise ValueError("Missing required columns")
+
+                    r = df.iloc[0]
+
+                    if int(r["seed"]) != seed:
+                        raise ValueError("Seed mismatch")
+
+                    if str(r["client_id"]).lower() != client:
+                        raise ValueError("Client mismatch")
+
+                    values = {m: float(r[m]) for m in METRICS}
+
+                    if any(
+                        not np.isfinite(v) or not 0 <= v <= 1
+                        for v in values.values()
+                    ):
+                        raise ValueError("Invalid metric")
+
+                    current.append({
+                        "method": "FedProto",
+                        "aggregator": agg,
+                        "gate_on": np.nan,
+                        "malicious_count": attack,
+                        "is_malicious": int(i <= attack),
+                        "client": client,
+                        "seed": seed,
+                        "split_seed": 42,
+                        "rounds": 50,
+                        **values,
+                        "fpr_benign_as_attack": np.nan,
+                        "dataset": r.get("dataset", ""),
+                        "source_file": str(path.relative_to(ROOT))
+                    })
+
+                except Exception as e:
+                    errors.append(f"{client}: {e}")
+
+            complete = len(current) == 9 and not errors
+
+            manifest.append({
+                "aggregator": agg,
+                "malicious_count": attack,
+                "seed": seed,
+                "clients_valid": len(current),
+                "complete": complete,
+                "status": "COMPLETE" if complete else "; ".join(errors)
+            })
+
+            if complete:
+                rows.extend(current)
+
+manifest_df = pd.DataFrame(manifest)
+manifest_df.to_csv(OUT / "run_manifest.csv", index=False)
+
+manifest_df.pivot(
+    index="seed",
+    columns=["aggregator", "malicious_count"],
+    values="complete"
+).to_csv(OUT / "seed_coverage_matrix.csv")
+
+all_df = pd.DataFrame(rows)
+all_df.to_csv(OUT / "all_client_results.csv", index=False)
+
+print(f"Complete runs: {manifest_df.complete.sum()}/120")
+print(f"Client records: {len(all_df)}/1080")
+print(f"Saved to: {OUT}")
+print("FPR unavailable in source final-metrics files.")

@@ -1,0 +1,29 @@
+{
+  "method": "FedProto",
+  "attack": "Property Inference",
+  "configuration": "prototype_statistics_without_counts",
+  "target_client": 1,
+  "first_rounds": 5,
+  "features_per_run": 120,
+  "n_shadow": 20,
+  "n_heldout": 20,
+  "roc_auc": 0.77,
+  "accuracy": 0.7,
+  "precision": 0.7,
+  "recall": 0.7,
+  "f1": 0.7,
+  "confusion_matrix": [
+    [
+      7,
+      3
+    ],
+    [
+      3,
+      7
+    ]
+  ],
+  "property_0": "5% target-label prevalence",
+  "property_1": "15% target-label prevalence",
+  "class_counts_included": false,
+  "caveat": "Explicit class counts are excluded. Prototype statistics and missing-class zero vectors may still reveal prevalence."
+}

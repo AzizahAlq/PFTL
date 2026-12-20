@@ -1,0 +1,95 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796998725.089972  188181 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1796998777.679108  188181 cuda_platform.cc:57] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+=== Source Location Trace: === 
+external/xla/xla/stream_executor/cuda/cuda_status.cc:50
+
+I0000 00:00:1796998777.680987  188181 cuda_diagnostics.cc:160] env: CUDA_VISIBLE_DEVICES="-1"
+I0000 00:00:1796998777.681003  188181 cuda_diagnostics.cc:163] CUDA_VISIBLE_DEVICES is set to -1 - this hides all GPUs from CUDA
+I0000 00:00:1796998777.681010  188181 cuda_diagnostics.cc:171] verbose logging is disabled. Rerun with verbose logging (usually --v=1 or --vmodule=cuda_diagnostics=1) to get more diagnostic output from this module
+I0000 00:00:1796998777.681013  188181 cuda_diagnostics.cc:176] retrieving CUDA diagnostic information for host: issnode6
+I0000 00:00:1796998777.681018  188181 cuda_diagnostics.cc:183] hostname: issnode6
+I0000 00:00:1796998777.681084  188181 cuda_diagnostics.cc:190] libcuda reported version is: 595.71.5
+I0000 00:00:1796998777.681120  188181 cuda_diagnostics.cc:194] kernel reported version is: 595.71.5
+I0000 00:00:1796998777.681124  188181 cuda_diagnostics.cc:284] kernel version seems to match DSO: 595.71.5
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_64/process_logs/client1.log
+FAILED or INCOMPLETE: seed=64 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_64/process_logs/client1.log
+FAILED or INCOMPLETE: seed=64 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_64/process_logs/client1.log
+FAILED or INCOMPLETE: seed=64 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_64/process_logs/client1.log
+FAILED or INCOMPLETE: seed=64 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_256/process_logs/client1.log
+FAILED or INCOMPLETE: seed=256 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_256/process_logs/client1.log
+FAILED or INCOMPLETE: seed=256 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_256/process_logs/client1.log
+FAILED or INCOMPLETE: seed=256 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_256/process_logs/client1.log
+FAILED or INCOMPLETE: seed=256 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_321/process_logs/client1.log
+FAILED or INCOMPLETE: seed=321 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_321/process_logs/client1.log
+FAILED or INCOMPLETE: seed=321 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_321/process_logs/client1.log
+FAILED or INCOMPLETE: seed=321 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_321/process_logs/client1.log
+FAILED or INCOMPLETE: seed=321 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_456/process_logs/client1.log
+FAILED or INCOMPLETE: seed=456 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_456/process_logs/client1.log
+FAILED or INCOMPLETE: seed=456 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_456/process_logs/client1.log
+FAILED or INCOMPLETE: seed=456 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_456/process_logs/client1.log
+FAILED or INCOMPLETE: seed=456 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_567/process_logs/client1.log
+FAILED or INCOMPLETE: seed=567 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_567/process_logs/client1.log
+FAILED or INCOMPLETE: seed=567 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_567/process_logs/client1.log
+FAILED or INCOMPLETE: seed=567 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_567/process_logs/client1.log
+FAILED or INCOMPLETE: seed=567 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_678/process_logs/client1.log
+FAILED or INCOMPLETE: seed=678 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_678/process_logs/client1.log
+FAILED or INCOMPLETE: seed=678 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_678/process_logs/client1.log
+FAILED or INCOMPLETE: seed=678 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_678/process_logs/client1.log
+FAILED or INCOMPLETE: seed=678 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_789/process_logs/client1.log
+FAILED or INCOMPLETE: seed=789 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_789/process_logs/client1.log
+FAILED or INCOMPLETE: seed=789 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_789/process_logs/client1.log
+FAILED or INCOMPLETE: seed=789 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_789/process_logs/client1.log
+FAILED or INCOMPLETE: seed=789 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_1024/process_logs/client1.log
+FAILED or INCOMPLETE: seed=1024 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_1024/process_logs/client1.log
+FAILED or INCOMPLETE: seed=1024 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_1024/process_logs/client1.log
+FAILED or INCOMPLETE: seed=1024 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_1024/process_logs/client1.log
+FAILED or INCOMPLETE: seed=1024 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_2048/process_logs/client1.log
+FAILED or INCOMPLETE: seed=2048 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_2048/process_logs/client1.log
+FAILED or INCOMPLETE: seed=2048 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_2048/process_logs/client1.log
+FAILED or INCOMPLETE: seed=2048 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_2048/process_logs/client1.log
+FAILED or INCOMPLETE: seed=2048 group=heldout property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/shadow/seed_3141/process_logs/client1.log
+FAILED or INCOMPLETE: seed=3141 group=shadow property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/shadow/seed_3141/process_logs/client1.log
+FAILED or INCOMPLETE: seed=3141 group=shadow property=1
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_05/heldout/seed_3141/process_logs/client1.log
+FAILED or INCOMPLETE: seed=3141 group=heldout property=0
+ERROR: client1 failed; see /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/PFTL/results/01_mean/gate_on/property_15/heldout/seed_3141/process_logs/client1.log
+FAILED or INCOMPLETE: seed=3141 group=heldout property=1

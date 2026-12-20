@@ -1,0 +1,133 @@
+==========================================
+FedProto Homogeneous Property Inference
+==========================================
+Job ID: 24692
+Node: issnode6
+Python: /nfs/aalqahtani/venv314/bin/python
+Target client: 2
+Rounds: 50
+GPU disabled: -1
+Started: Fri Dec 11 05:07:05 PM +03 2026
+==========================================
+TensorFlow: 2.22.0
+Available GPUs: []
+FedProto seed=64 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_64
+FedProto seed=256 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_256
+FedProto seed=321 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_321
+FedProto seed=456 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_456
+FedProto seed=567 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_567
+FedProto seed=678 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_678
+FedProto seed=789 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_789
+FedProto seed=1024 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_1024
+FedProto seed=2048 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_2048
+FedProto seed=3141 group=shadow property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_3141
+FedProto seed=64 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_64
+FedProto seed=256 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_256
+FedProto seed=321 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_321
+FedProto seed=456 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_456
+FedProto seed=567 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_567
+FedProto seed=678 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_678
+FedProto seed=789 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_789
+FedProto seed=1024 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_1024
+FedProto seed=2048 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_2048
+FedProto seed=3141 group=shadow property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_15pct/seed_3141
+FedProto seed=64 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_64
+FedProto seed=256 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_256
+FedProto seed=321 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_321
+FedProto seed=456 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_456
+FedProto seed=567 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_567
+FedProto seed=678 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_678
+FedProto seed=789 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_789
+FedProto seed=1024 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_1024
+FedProto seed=2048 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_2048
+FedProto seed=3141 group=heldout property=0
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_05pct/seed_3141
+FedProto seed=64 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_64
+FedProto seed=256 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_256
+FedProto seed=321 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_321
+FedProto seed=456 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_456
+FedProto seed=567 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_567
+FedProto seed=678 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_678
+FedProto seed=789 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_789
+FedProto seed=1024 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_1024
+FedProto seed=2048 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_2048
+FedProto seed=3141 group=heldout property=1
+Verified nine clients, all prototype rounds, and property manifest
+PASS /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/heldout/prevalence_15pct/seed_3141

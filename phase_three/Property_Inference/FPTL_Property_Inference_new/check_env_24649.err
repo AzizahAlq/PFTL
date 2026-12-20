@@ -1,0 +1,6 @@
+/nfs/aalqahtani/venv/bin/python: No module named pip
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import tensorflow as tf; print('TensorFlow:',tf.__version__)
+    ^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'tensorflow'

@@ -1,0 +1,3 @@
+Node: issnode8
+Available Python modules:
+/var/spool/slurmd/job24650/slurm_script: line 21: module: command not found

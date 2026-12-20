@@ -1,0 +1,2 @@
+aggregation,gate,n_shadow,n_heldout,accuracy,auc,tn,fp,fn,tp
+01_mean,gate_on,19,18,0.5555555555555556,0.6049382716049383,8,1,7,2

@@ -1,0 +1,26 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796998026.799293  125599 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1796998085.472076  125599 cuda_platform.cc:57] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+=== Source Location Trace: ===
+external/xla/xla/stream_executor/cuda/cuda_status.cc:50
+
+I0000 00:00:1796998085.474969  125599 cuda_diagnostics.cc:160] env: CUDA_VISIBLE_DEVICES="-1"
+I0000 00:00:1796998085.474984  125599 cuda_diagnostics.cc:163] CUDA_VISIBLE_DEVICES is set to -1 - this hides all GPUs from CUDA
+I0000 00:00:1796998085.474992  125599 cuda_diagnostics.cc:171] verbose logging is disabled. Rerun with verbose logging (usually --v=1 or --vmodule=cuda_diagnostics=1) to get more diagnostic output from this module
+I0000 00:00:1796998085.474996  125599 cuda_diagnostics.cc:176] retrieving CUDA diagnostic information for host: issnode6
+I0000 00:00:1796998085.475001  125599 cuda_diagnostics.cc:183] hostname: issnode6
+I0000 00:00:1796998085.475074  125599 cuda_diagnostics.cc:190] libcuda reported version is: 595.71.5
+I0000 00:00:1796998085.475116  125599 cuda_diagnostics.cc:194] kernel reported version is: 595.71.5
+I0000 00:00:1796998085.475121  125599 cuda_diagnostics.cc:284] kernel version seems to match DSO: 595.71.5
+Traceback (most recent call last):
+  File "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/evaluate_property_inference.py", line 59, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/evaluate_property_inference.py", line 37, in main
+    X.append(features(run,a.target_client,a.first_rounds))
+             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/evaluate_property_inference.py", line 17, in features
+    if not f.exists():raise FileNotFoundError(f)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: /nfs/aalqahtani/PFTL/phase_three/Membership_Inference/Homogeneous_MIA_Three_Methods/FedProto/property_runs/client1/shadow/prevalence_05pct/seed_1024/server/observed_client_prototypes/round_001_1.npz
