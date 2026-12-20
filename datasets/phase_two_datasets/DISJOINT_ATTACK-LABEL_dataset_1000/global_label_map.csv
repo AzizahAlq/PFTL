@@ -1,12 +1,3 @@
-global_class_id,label
-0,BENIGN
-1,DDoS
-2,PortScan
-3,Bot
-4,FTP-Patator
-5,SSH-Patator
-6,DoS Hulk
-7,DoS GoldenEye
-8,DoS slowloris
-9,DoS Slowhttptest
-10,Web Attack - Brute Force
+version https://git-lfs.github.com/spec/v1
+oid sha256:b603da4b844fe82cd80a617edd53ce01317c77289910ac1aa9c1e265b3bb25a9
+size 173

@@ -1,6 +1,3 @@
-client,architecture,benign_label,attack_1,attack_2,benign_samples,attack_1_samples,attack_2_samples,total_samples,csv_path
-client01,MLP,BENIGN,DDoS,PortScan,1000,1000,1000,3000,client01.csv
-client02,CNN,BENIGN,Bot,FTP-Patator,1000,1000,1000,3000,client02.csv
-client03,LSTM,BENIGN,SSH-Patator,DoS Hulk,1000,1000,1000,3000,client03.csv
-client04,Transformer,BENIGN,DoS GoldenEye,DoS slowloris,1000,1000,1000,3000,client04.csv
-client05,MLP,BENIGN,DoS Slowhttptest,Web Attack - Brute Force,1000,1000,1000,3000,client05.csv
+version https://git-lfs.github.com/spec/v1
+oid sha256:cbc88c2802730ff48ecae144172e6e09b884c05283baa600d9aee6f650672e47
+size 518

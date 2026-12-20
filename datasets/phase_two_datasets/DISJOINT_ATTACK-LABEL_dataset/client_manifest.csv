@@ -1,6 +1,0 @@
-client,architecture,benign_label,attack_1,attack_2,benign_samples,attack_1_samples,attack_2_samples,total_samples,csv_path
-client01,MLP,BENIGN,DDoS,PortScan,1100,1100,1100,3300,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/datasets/client01.csv
-client02,CNN,BENIGN,Bot,FTP-Patator,1100,1100,1100,3300,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/datasets/client02.csv
-client03,LSTM,BENIGN,SSH-Patator,DoS Hulk,1100,1100,1100,3300,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/datasets/client03.csv
-client04,Transformer,BENIGN,DoS GoldenEye,DoS slowloris,1100,1100,1100,3300,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/datasets/client04.csv
-client05,MLP,BENIGN,DoS Slowhttptest,Web Attack - Brute Force,1100,1100,1100,3300,/nfs/aalqahtani/Proto_PFTL_Multi_class/DISJOINT_ATTACK-LABEL_EXPERIMENT/datasets/client05.csv
