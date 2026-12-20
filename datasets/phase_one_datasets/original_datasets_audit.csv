@@ -1,0 +1,7 @@
+Client,Dataset,Samples,Total_Columns,Input_Features,Classes,Missing_Values,Duplicate_Rows
+Client 1,client1_CIC-IoT-2022.csv,31980,78,77,2,0,0
+Client 2,client2_CIC_BCCC_NRC.csv,31979,84,77,2,0,0
+Client 3,client3_cic_iot_2023.csv,31546,38,37,2,0,0
+Client 4,client4_Balanced_TON_IOT.csv,29195,44,43,2,0,0
+Client 5,client5_nusw_nb15.csv,29263,43,42,2,0,0
+Client 6,client6_cic_ids_2017.csv,26875,79,78,2,0,0

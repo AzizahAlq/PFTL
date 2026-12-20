@@ -1,0 +1,673 @@
+#!/usr/bin/env python3.10
+
+"""
+Standalone Client 9 — MLP
+=========================
+
+Architecture:
+    Private MLP Dense(64)
+    -> BatchNormalization
+    -> Dropout(0.25)
+    -> Private Dense(32)
+    -> Private Adapter Dense(8)
+    -> Local Interface Dense(8)
+    -> Private Classifier
+
+This is the standalone counterpart of PFTL Client 9.
+
+No federation.
+No server.
+No gRPC.
+No shared-weight exchange.
+No validation gate.
+No gamma mixing.
+
+Saves:
+1. Final test metrics
+2. Total training time
+3. Epoch-by-epoch training and validation logs
+"""
+
+import os
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import fixed_protocol as fp
+import random
+import time
+from pathlib import Path
+
+
+# ============================================================
+# Reproducibility
+# ============================================================
+
+SEED = int(os.getenv('SEED','32'))
+
+os.environ["PYTHONHASHSEED"] = str(SEED)
+os.environ["TF_DETERMINISTIC_OPS"] = "1"
+os.environ["TF_CUDNN_DETERMINISTIC"] = "1"
+os.environ["TF_CPP_MIN_LOG_LEVEL"] = "2"
+
+random.seed(SEED)
+
+import numpy as np
+
+np.random.seed(SEED)
+
+import pandas as pd
+import tensorflow as tf
+
+tf.keras.utils.set_random_seed(SEED)
+
+tf.config.threading.set_intra_op_parallelism_threads(1)
+tf.config.threading.set_inter_op_parallelism_threads(1)
+
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.utils.class_weight import compute_class_weight
+from sklearn.metrics import (
+    accuracy_score,
+    precision_recall_fscore_support,
+    classification_report,
+    confusion_matrix,
+)
+
+from tensorflow.keras import layers, models, optimizers
+
+
+# ============================================================
+# Settings
+# ============================================================
+
+CLIENT_ID = 'client9'
+ARCHITECTURE = "MLP"
+
+NUM_EPOCHS = int(os.getenv('NUM_ROUNDS','50'))
+BATCH_SIZE = 128
+LEARNING_RATE = 0.001
+
+PRIVATE_DIM = 8
+HIDDEN_DIM = 8
+
+CLIP_NORM = 1.0
+
+TEST_SIZE = 0.15
+VAL_SIZE_FROM_TRAIN = 0.15 / (1.0 - TEST_SIZE)
+
+
+# ============================================================
+# Paths
+# ============================================================
+
+BASE_DIR = fp.EXP
+
+DATA_DIR = fp.DATA
+
+CSV_PATH = (
+    fp.dataset_path('client9')
+)
+
+OUT_DIR = (
+    fp.output_dir('Standalone','client9')
+)
+
+OUT_DIR.mkdir(
+    parents=True,
+    exist_ok=True,
+)
+
+
+# ============================================================
+# Output files
+# Seed-specific so different runs are not overwritten
+# ============================================================
+
+FINAL_RESULTS = (
+    OUT_DIR/'final_test_all_seeds.csv'
+)
+
+TRAINING_LOG = (
+    OUT_DIR
+    / f"client9_standalone_training_log_seed{SEED}.csv"
+)
+
+
+# ============================================================
+# Labels
+# ============================================================
+
+LABEL_COL = 'Attack'
+
+CLASS_NAMES = fp.CLASSES
+
+CLASS_TO_ID = {name:i for i,name in enumerate(fp.CLASSES)}
+
+
+# ============================================================
+# Data
+# ============================================================
+
+def load_data():
+    a=fp.load_data(CLIENT_ID,OUT_DIR)
+    return (*a[:6],a[7])
+
+
+# ============================================================
+# Standalone MLP
+# ============================================================
+
+def build_model(
+    input_shape,
+    num_classes,
+):
+
+    inputs = layers.Input(
+        shape=input_shape,
+        name="input",
+    )
+
+    # ========================================================
+    # Private MLP encoder
+    # ========================================================
+
+    x = layers.Dense(
+        64,
+        activation="relu",
+        name="private_mlp_dense1",
+    )(inputs)
+
+    x = layers.BatchNormalization(
+        name="private_mlp_bn1"
+    )(x)
+
+    x = layers.Dropout(
+        0.25,
+        name="private_mlp_dropout1",
+    )(x)
+
+    x = layers.Dense(
+        32,
+        activation="relu",
+        name="private_mlp_dense2",
+    )(x)
+
+    # ========================================================
+    # Private adapter
+    # Same as PFTL
+    # ========================================================
+
+    x = layers.Dense(
+        PRIVATE_DIM,
+        activation="relu",
+        name="private_adapter",
+    )(x)
+
+    # ========================================================
+    # Local interface
+    #
+    # Architecturally identical to PFTL shared interface.
+    # Standalone never exchanges these parameters.
+    # ========================================================
+
+    x = layers.Dense(
+        HIDDEN_DIM,
+        activation="relu",
+        name="shared_interface",
+    )(x)
+
+    # ========================================================
+    # Private classifier
+    # ========================================================
+
+    logits = layers.Dense(
+        num_classes,
+        activation=None,
+        name="local_classifier_logits",
+    )(x)
+
+    return models.Model(
+        inputs=inputs,
+        outputs=logits,
+        name="Standalone_Client9_MLP",
+    )
+
+
+# ============================================================
+# Test evaluation
+# ============================================================
+
+def evaluate_test(
+    model,
+    X_test,
+    y_test,
+):
+
+    logits = model.predict(
+        X_test,
+        batch_size=BATCH_SIZE,
+        verbose=0,
+    )
+
+    pred = np.argmax(
+        logits,
+        axis=1,
+    )
+
+    accuracy = accuracy_score(
+        y_test,
+        pred,
+    )
+
+    (
+        macro_precision,
+        macro_recall,
+        macro_f1,
+        _,
+    ) = precision_recall_fscore_support(
+        y_test,
+        pred,
+        average="macro",
+        zero_division=0,
+    )
+
+    (
+        weighted_precision,
+        weighted_recall,
+        weighted_f1,
+        _,
+    ) = precision_recall_fscore_support(
+        y_test,
+        pred,
+        average="weighted",
+        zero_division=0,
+    )
+
+    return {
+        "accuracy":
+            float(accuracy),
+
+        "macro_precision":
+            float(macro_precision),
+
+        "macro_recall":
+            float(macro_recall),
+
+        "macro_f1":
+            float(macro_f1),
+
+        "weighted_precision":
+            float(weighted_precision),
+
+        "weighted_recall":
+            float(weighted_recall),
+
+        "weighted_f1":
+            float(weighted_f1),
+
+        "predictions":
+            pred,
+    }
+
+
+# ============================================================
+# Main
+# ============================================================
+
+def main():
+
+    print("=" * 70)
+    print("CLIENT 9 — STANDALONE MLP")
+    print("=" * 70)
+
+    print(
+        "Architecture: "
+        "Dense(64) -> "
+        "BN -> "
+        "Dropout(0.25) -> "
+        "Dense(32) -> "
+        "Adapter(8) -> "
+        "Interface(8) -> "
+        "Classifier"
+    )
+
+    print(
+        f"Seed={SEED}, "
+        f"Epochs={NUM_EPOCHS}, "
+        f"Batch={BATCH_SIZE}, "
+        f"LR={LEARNING_RATE}"
+    )
+
+    print("=" * 70)
+
+    (
+        X_train,
+        X_val,
+        X_test,
+        y_train,
+        y_val,
+        y_test,
+        class_weight,
+    ) = load_data()
+
+    # ========================================================
+    # Build model
+    # ========================================================
+
+    model = build_model(
+        input_shape=(
+            X_train.shape[1],
+        ),
+        num_classes=len(CLASS_NAMES),
+    )
+
+    # ========================================================
+    # Compile
+    # ========================================================
+
+    model.compile(
+        optimizer=optimizers.Adam(
+            learning_rate=LEARNING_RATE,
+            clipnorm=CLIP_NORM,
+        ),
+
+        loss=tf.keras.losses.SparseCategoricalCrossentropy(
+            from_logits=True
+        ),
+
+        metrics=[
+            tf.keras.metrics.SparseCategoricalAccuracy(
+                name="accuracy"
+            )
+        ],
+    )
+
+    model.summary()
+
+    print()
+    print(
+        f"Parameters: {model.count_params():,}"
+    )
+    print()
+
+    # ========================================================
+    # Train and measure time
+    # ========================================================
+
+    start_time = time.perf_counter()
+
+    history = model.fit(
+        X_train,
+        y_train,
+
+        validation_data=(
+            X_val,
+            y_val,
+        ),
+
+        epochs=NUM_EPOCHS,
+
+        batch_size=BATCH_SIZE,
+
+        class_weight=class_weight,
+
+        shuffle=True,
+
+        verbose=2,
+    )
+
+    training_time = (
+        time.perf_counter()
+        - start_time
+    )
+
+    # ========================================================
+    # Save epoch-by-epoch training log
+    # ========================================================
+
+    history_df = pd.DataFrame(
+        history.history
+    )
+
+    history_df.insert(
+        0,
+        "epoch",
+        np.arange(
+            1,
+            len(history_df) + 1
+        )
+    )
+
+    history_df.insert(
+        0,
+        "seed",
+        SEED
+    )
+
+    history_df.insert(
+        0,
+        "architecture",
+        ARCHITECTURE
+    )
+
+    history_df.insert(
+        0,
+        "client_id",
+        CLIENT_ID
+    )
+
+    history_df.to_csv(
+        TRAINING_LOG,
+        index=False,
+    )
+
+    print()
+    print(
+        f"Training log saved: "
+        f"{TRAINING_LOG}"
+    )
+
+    # ========================================================
+    # Final test
+    # ========================================================
+
+    test_metrics = evaluate_test(
+        model,
+        X_test,
+        y_test,
+    )
+
+    pred = test_metrics["predictions"]
+
+    # ========================================================
+    # Save final results
+    # ========================================================
+
+    result = {
+
+        "client_id":
+            CLIENT_ID,
+
+        "architecture":
+            ARCHITECTURE,
+
+        "seed":
+            SEED,
+
+        "train_samples":
+            len(y_train),
+
+        "val_samples":
+            len(y_val),
+
+        "test_samples":
+            len(y_test),
+
+        "epochs":
+            NUM_EPOCHS,
+
+        "batch_size":
+            BATCH_SIZE,
+
+        "learning_rate":
+            LEARNING_RATE,
+
+        "private_adapter_dim":
+            PRIVATE_DIM,
+
+        "interface_dim":
+            HIDDEN_DIM,
+
+        "parameters":
+            model.count_params(),
+
+        "training_time_sec":
+            float(training_time),
+
+        "test_accuracy":
+            test_metrics["accuracy"],
+
+        "test_macro_precision":
+            test_metrics["macro_precision"],
+
+        "test_macro_recall":
+            test_metrics["macro_recall"],
+
+        "test_macro_f1":
+            test_metrics["macro_f1"],
+
+        "test_weighted_precision":
+            test_metrics["weighted_precision"],
+
+        "test_weighted_recall":
+            test_metrics["weighted_recall"],
+
+        "test_weighted_f1":
+            test_metrics["weighted_f1"],
+    }
+
+    pd.DataFrame(
+        [result]
+    ).to_csv(
+        FINAL_RESULTS,
+        index=False,
+    )
+
+    # ========================================================
+    # Print final results
+    # ========================================================
+
+    print()
+    print("=" * 70)
+    print("FINAL TEST RESULTS")
+    print("=" * 70)
+
+    print(
+        f"Client:               "
+        f"{CLIENT_ID}"
+    )
+
+    print(
+        f"Architecture:         "
+        f"{ARCHITECTURE}"
+    )
+
+    print(
+        f"Seed:                 "
+        f"{SEED}"
+    )
+
+    print(
+        f"Accuracy:             "
+        f"{test_metrics['accuracy']:.6f}"
+    )
+
+    print(
+        f"Macro-Precision:      "
+        f"{test_metrics['macro_precision']:.6f}"
+    )
+
+    print(
+        f"Macro-Recall:         "
+        f"{test_metrics['macro_recall']:.6f}"
+    )
+
+    print(
+        f"Macro-F1:             "
+        f"{test_metrics['macro_f1']:.6f}"
+    )
+
+    print(
+        f"Weighted-Precision:   "
+        f"{test_metrics['weighted_precision']:.6f}"
+    )
+
+    print(
+        f"Weighted-Recall:      "
+        f"{test_metrics['weighted_recall']:.6f}"
+    )
+
+    print(
+        f"Weighted-F1:          "
+        f"{test_metrics['weighted_f1']:.6f}"
+    )
+
+    print(
+        f"Training time:        "
+        f"{training_time:.2f} seconds"
+    )
+
+    print(
+        f"Parameters:           "
+        f"{model.count_params():,}"
+    )
+
+    print("=" * 70)
+
+    # ========================================================
+    # Classification report
+    # ========================================================
+
+    print()
+    print("CLASSIFICATION REPORT")
+    print("=" * 70)
+
+    print(
+        classification_report(
+            y_test,
+            pred,
+            target_names=CLASS_NAMES,
+            zero_division=0,
+        )
+    )
+
+    # ========================================================
+    # Confusion matrix
+    # ========================================================
+
+    print("CONFUSION MATRIX")
+    print("=" * 70)
+
+    print(
+        confusion_matrix(
+            y_test,
+            pred,
+        )
+    )
+
+    print()
+
+    print(
+        f"Final metrics saved: "
+        f"{FINAL_RESULTS}"
+    )
+
+    print(
+        f"Training log saved: "
+        f"{TRAINING_LOG}"
+    )
+
+
+if __name__ == '__main__':
+    tf.keras.utils.set_random_seed(SEED)
+    main()

@@ -1,8 +1,0 @@
-numpy
-pandas
-tensorflow
-scikit-learn
-grpcio
-protobuf
-matplotlib
-seaborn

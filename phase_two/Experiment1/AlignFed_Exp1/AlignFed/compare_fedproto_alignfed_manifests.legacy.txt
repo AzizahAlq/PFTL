@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Compare existing FedProto and AlignFed split manifests, without retraining."""
+import argparse
+import json
+from pathlib import Path
+import pandas as pd
+
+p = argparse.ArgumentParser()
+p.add_argument('--fedproto', required=True, type=Path)
+p.add_argument('--alignfed', required=True, type=Path)
+p.add_argument('--output', type=Path, default=Path('manifest_comparison.json'))
+a = p.parse_args()
+
+def load(path):
+    df = pd.read_csv(path)
+    if 'original_csv_row_id' not in df or 'split' not in df:
+        raise ValueError(f'{path}: requires original_csv_row_id and split columns')
+    df['original_csv_row_id'] = pd.to_numeric(df['original_csv_row_id'], errors='raise').astype('int64')
+    if df['original_csv_row_id'].duplicated().any():
+        raise ValueError(f'{path}: duplicate row IDs')
+    df['split'] = df['split'].astype(str).str.strip().str.lower().replace({'val':'validation','valid':'validation'})
+    if not df['split'].isin(['train','validation','test']).all():
+        raise ValueError(f'{path}: unexpected split labels: {df["split"].unique()}')
+    if 'common_5000' in df:
+        df['common_5000'] = df['common_5000'].astype(str).str.strip().str.lower().isin(['true','1','yes'])
+    return df.set_index('original_csv_row_id').sort_index()
+
+fed = load(a.fedproto)
+align = load(a.alignfed)
+ids_f = set(fed.index); ids_a = set(align.index)
+common = sorted(ids_f & ids_a)
+summary = {'fedproto_file':str(a.fedproto), 'alignfed_file':str(a.alignfed),
+           'fedproto_rows':len(fed), 'alignfed_rows':len(align),
+           'row_ids_identical':ids_f == ids_a,
+           'fedproto_only_ids':len(ids_f-ids_a), 'alignfed_only_ids':len(ids_a-ids_f)}
+summary['split_counts'] = {'fedproto':fed['split'].value_counts().to_dict(), 'alignfed':align['split'].value_counts().to_dict()}
+for split in ('train','validation','test'):
+    f=set(fed.index[fed['split']==split]); g=set(align.index[align['split']==split])
+    summary[f'{split}_row_ids_identical'] = f==g
+    summary[f'{split}_mismatched_rows'] = len(f^g)
+summary['split_assignment_mismatches'] = int((fed.loc[common,'split'] != align.loc[common,'split']).sum())
+for col in ('local_label_id','global_id','semantic_label','common_5000'):
+    if col in fed and col in align:
+        f=fed.loc[common,col]; g=align.loc[common,col]
+        if col=='semantic_label':
+            f=f.astype(str).str.strip(); g=g.astype(str).str.strip()
+        summary[f'{col}_mismatches'] = int((f!=g).sum())
+    else:
+        summary[f'{col}_mismatches'] = 'NOT CHECKED (column absent in one manifest)'
+summary['PASS_split_identity'] = bool(ids_f==ids_a and summary['split_assignment_mismatches']==0)
+summary['PASS_common_subset'] = (summary['common_5000_mismatches']==0) if isinstance(summary['common_5000_mismatches'],int) else None
+summary['PASS_labels'] = all(summary[f'{c}_mismatches']==0 for c in ('local_label_id','global_id','semantic_label') if isinstance(summary[f'{c}_mismatches'],int))
+a.output.parent.mkdir(parents=True,exist_ok=True)
+a.output.write_text(json.dumps(summary,indent=2),encoding='utf-8')
+print(json.dumps(summary,indent=2))
+print(f'\nSaved: {a.output}')

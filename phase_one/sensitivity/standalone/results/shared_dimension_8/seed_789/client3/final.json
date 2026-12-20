@@ -1,0 +1,19 @@
+{
+  "seed": 789,
+  "client": "client3",
+  "dataset": "CIC-IoT-2023",
+  "method": "standalone",
+  "round": 8,
+  "accuracy": 0.8062700964630225,
+  "precision_macro": 0.8100302400562022,
+  "recall_macro": 0.8062700964630225,
+  "f1_macro": 0.8056809057948999,
+  "tn": 2143,
+  "fp": 345,
+  "fn": 619,
+  "tp": 1869,
+  "bytes_sent": 0,
+  "bytes_recv": 0,
+  "train_time_sec": 2.5769470399991405,
+  "parameters": 93
+}

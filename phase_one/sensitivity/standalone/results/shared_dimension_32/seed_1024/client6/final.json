@@ -1,0 +1,19 @@
+{
+  "seed": 1024,
+  "client": "client6",
+  "dataset": "CICIDS-2017",
+  "method": "standalone",
+  "round": 8,
+  "accuracy": 0.7124494168055225,
+  "precision_macro": 0.7080875556905908,
+  "recall_macro": 0.7110552008143625,
+  "f1_macro": 0.7088515684630315,
+  "tn": 1730,
+  "fp": 670,
+  "fn": 538,
+  "tp": 1263,
+  "bytes_sent": 0,
+  "bytes_recv": 0,
+  "train_time_sec": 2.67477449999933,
+  "parameters": 237
+}

@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Read-only, six-client FedProto vs AlignFed split-manifest audit.
+
+Requires pandas. Does not train, generate splits, or modify experiment files.
+Exit 0: all six clients have identical row/split identities and no checked label
+        discrepancies; optional checks may remain unverified.
+Exit 1: a mismatch, missing file, ambiguous file, or invalid manifest.
+"""
+import re
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+SPLITS = ('train', 'validation', 'test')
+FIELDS = ('local_label_id', 'global_id', 'semantic_label', 'common_5000')
+
+
+def candidates(root, client, seed):
+    # Restrict discovery to this client and this seed, preventing accidental
+    # comparison of other clients' files or another seed's output.
+    found = []
+    for path in root.rglob('*.csv'):
+        name = path.name.lower()
+        if 'manifest' not in name:
+            continue
+        parts = [p.lower() for p in path.parts]
+        client_pattern = rf'(?<!\d)client[_-]?{client}(?!\d)'
+        if not (re.search(client_pattern, name) or any(re.search(client_pattern, p) for p in parts)):
+            continue
+        seed_values = re.findall(r'seed[_-]?(\d+)', str(path).lower())
+        if seed_values and any(int(s) != seed for s in seed_values):
+            continue
+        found.append(path)
+    return sorted(set(found))
+
+
+def select(root, client, seed, preferred):
+    paths = candidates(root, client, seed)
+    if not paths:
+        return None, 'MISSING', []
+    # Prefer explicitly seed-tagged client manifests. Avoid arbitrary selection.
+    priorities = [
+        lambda p: f'client{client}_split_manifest_seed{seed}.csv' == p.name.lower(),
+        lambda p: f'client{client}_split_manifest.csv' == p.name.lower(),
+        lambda p: p.name.lower() == 'shared_split_manifest.csv',
+    ]
+    for check in priorities:
+        matching = [p for p in paths if check(p)]
+        if len(matching) == 1:
+            return matching[0], None, paths
+        if len(matching) > 1:
+            return None, 'AMBIGUOUS', matching
+    if len(paths) == 1:
+        return paths[0], None, paths
+    return None, 'AMBIGUOUS', paths
+
+
+def load(path):
+    df = pd.read_csv(path, low_memory=False)
+    needed = {'original_csv_row_id', 'split'}
+    if not needed.issubset(df.columns):
+        raise ValueError(f'Missing columns: {sorted(needed-set(df.columns))}')
+    raw = pd.to_numeric(df['original_csv_row_id'], errors='raise')
+    if raw.isna().any() or (raw != raw.astype('int64')).any():
+        raise ValueError('Invalid original_csv_row_id values')
+    df['original_csv_row_id'] = raw.astype('int64')
+    if df['original_csv_row_id'].duplicated().any():
+        raise ValueError('Duplicate original_csv_row_id values')
+    df['split'] = df['split'].astype(str).str.strip().str.lower().replace({
+        'val': 'validation', 'valid': 'validation', 'training': 'train',
+        'testing': 'test', 'dev': 'validation',
+    })
+    if not df['split'].isin(SPLITS).all():
+        raise ValueError(f'Unexpected split values: {sorted(set(df['split'])-set(SPLITS))}')
+    for field in ('local_label_id', 'global_id'):
+        if field in df:
+            numeric = pd.to_numeric(df[field], errors='raise')
+            if numeric.isna().any() or (numeric != numeric.astype('int64')).any():
+                raise ValueError(f'Invalid {field} values')
+            df[field] = numeric.astype('int64')
+    if 'common_5000' in df:
+        raw = df['common_5000'].astype(str).str.strip().str.lower()
+        if not raw.isin(('true', 'false', '1', '0', 'yes', 'no')).all():
+            raise ValueError('Invalid common_5000 boolean values')
+        df['common_5000'] = raw.isin(('true', '1', 'yes'))
+        if (df.loc[df['common_5000'], 'split'] != 'test').any():
+            raise ValueError('common_5000 includes non-test rows')
+    if 'semantic_label' in df:
+        df['semantic_label'] = df['semantic_label'].astype(str).str.strip()
+    return df.set_index('original_csv_row_id').sort_index()
+
+
+def audit(fed, align):
+    f_ids, a_ids = set(fed.index), set(align.index)
+    overlap = sorted(f_ids & a_ids)
+    result = {
+        'fedproto_rows': len(fed), 'alignfed_rows': len(align),
+        'row_ids_identical': f_ids == a_ids,
+        'fedproto_only_count': len(f_ids-a_ids),
+        'alignfed_only_count': len(a_ids-f_ids),
+        'fedproto_only_examples': sorted(f_ids-a_ids)[:10],
+        'alignfed_only_examples': sorted(a_ids-f_ids)[:10],
+        'fedproto_split_counts': {s: int((fed['split']==s).sum()) for s in SPLITS},
+        'alignfed_split_counts': {s: int((align['split']==s).sum()) for s in SPLITS},
+    }
+    for split in SPLITS:
+        f = set(fed.index[fed['split'] == split]); a = set(align.index[align['split'] == split])
+        result[f'{split}_identical'] = f == a
+        result[f'{split}_symmetric_difference'] = len(f ^ a)
+    mismatch = fed.loc[overlap, 'split'] != align.loc[overlap, 'split']
+    result['split_assignment_mismatches'] = int(mismatch.sum())
+    result['split_mismatch_examples'] = [
+        {'row_id': int(i), 'fedproto': str(fed.at[i, 'split']), 'alignfed': str(align.at[i, 'split'])}
+        for i in mismatch.index[mismatch][:10]
+    ]
+    for field in FIELDS:
+        key = f'{field}_mismatches'
+        if field not in fed or field not in align:
+            result[key] = None
+            result[f'{field}_status'] = 'NOT_CHECKED_MISSING_COLUMN'
+            continue
+        diffs = fed.loc[overlap, field] != align.loc[overlap, field]
+        result[key] = int(diffs.sum())
+        result[f'{field}_status'] = 'PASS' if not diffs.any() else 'FAIL'
+        result[f'{field}_mismatch_examples'] = [int(i) for i in diffs.index[diffs][:10]]
+    result['split_identity_pass'] = bool(
+        result['row_ids_identical'] and result['split_assignment_mismatches'] == 0
+        and all(result[f'{s}_identical'] for s in SPLITS)
+    )
+    result['overall_status'] = 'PASS' if result['split_identity_pass'] and all(
+        result[f'{c}_mismatches'] in (None, 0) for c in FIELDS
+    ) else 'FAIL'
+    result['all_optional_fields_checked'] = all(result[f'{c}_mismatches'] is not None for c in FIELDS)
+    return result
+
+
+# Edit these paths only if your HPC folder names are different.
+EXPERIMENT_ROOT = Path('/nfs/aalqahtani/PFTL/phase_two/Experiment1')
+FEDPROTO_ROOT = EXPERIMENT_ROOT / 'FedProto'
+ALIGNFED_ROOT = EXPERIMENT_ROOT / 'AlignFed_Exp1' / 'AlignFed'
+SEED = 123
+
+
+def main():
+    roots = {'FedProto': FEDPROTO_ROOT, 'AlignFed': ALIGNFED_ROOT}
+    print(f"\nFedProto vs AlignFed | seed {SEED} | READ-ONLY, NO OUTPUT FILES")
+    for method, root in roots.items():
+        print(f'{method} root: {root}')
+        if not root.is_dir():
+            print(f'ERROR: {method} directory not found: {root}')
+            print('Edit FEDPROTO_ROOT or ALIGNFED_ROOT at the top of this script.')
+            return 2
+    print('\n' + f'{"Client":<8} {"Status":<22} {"Train":<12} {"Validation":<12} {"Test":<12} {"Labels":<12} {"Common5000":<12}')
+    print('-' * 102)
+    results = []
+    for client in range(1, 7):
+        paths = {}
+        errors = []
+        for method, root in [('FedProto', FEDPROTO_ROOT), ('AlignFed', ALIGNFED_ROOT)]:
+            path, err, options = select(root, client, SEED, method)
+            if err:
+                errors.append((method, err, options))
+            else:
+                paths[method] = path
+        if errors:
+            status = 'MISSING/AMBIGUOUS'
+            print(f'{client:<8} {status:<22} {"-":<12} {"-":<12} {"-":<12} {"-":<12} {"-":<12}')
+            for method, err, options in errors:
+                print(f'  {method}: {err}')
+                for option in options[:10]:
+                    print(f'    candidate: {option}')
+            results.append(status)
+            continue
+        try:
+            result = audit(load(paths['FedProto']), load(paths['AlignFed']))
+        except Exception as exc:
+            status = 'ERROR'
+            print(f'{client:<8} {status:<22} {"-":<12} {"-":<12} {"-":<12} {"-":<12} {"-":<12}')
+            print(f'  {type(exc).__name__}: {exc}')
+            results.append(status)
+            continue
+        def split_text(split):
+            diff = result[f'{split}_symmetric_difference']
+            return 'OK' if result[f'{split}_identical'] else f'FAIL({diff})'
+        label_values = [result[f'{field}_mismatches'] for field in FIELDS[:3]]
+        labels = 'UNCHECKED' if any(v is None for v in label_values) else ('OK' if sum(label_values) == 0 else f'FAIL({sum(label_values)})')
+        common = result['common_5000_mismatches']
+        common_text = 'UNCHECKED' if common is None else ('OK' if common == 0 else f'FAIL({common})')
+        status = result['overall_status']
+        if status == 'PASS' and not result['all_optional_fields_checked']:
+            status = 'PASS/PARTIAL'
+        print(f'{client:<8} {status:<22} {split_text("train"):<12} {split_text("validation"):<12} {split_text("test"):<12} {labels:<12} {common_text:<12}')
+        print(f'  FedProto: {paths["FedProto"]}')
+        print(f'  AlignFed: {paths["AlignFed"]}')
+        print(f'  Rows: FedProto={result["fedproto_rows"]:,}, AlignFed={result["alignfed_rows"]:,}; split assignment mismatches={result["split_assignment_mismatches"]}')
+        for example in result['split_mismatch_examples'][:5]:
+            print(f'    Split mismatch: {example}')
+        for field in FIELDS:
+            if result[f'{field}_status'] == 'NOT_CHECKED_MISSING_COLUMN':
+                print(f'    NOT CHECKED: {field} is missing from one or both manifests')
+            elif result[f'{field}_mismatches']:
+                print(f'    {field} mismatch examples: {result[f"{field}_mismatch_examples"][:5]}')
+        results.append(status)
+    print('\n' + '-' * 102)
+    print(f'Clients checked: {len(results)}/6')
+    print(f'Fully verified PASS: {sum(s == "PASS" for s in results)}/6')
+    print(f'Partial PASS (some optional fields missing): {sum(s == "PASS/PARTIAL" for s in results)}/6')
+    print(f'Failed/missing/error: {sum(s not in ("PASS", "PASS/PARTIAL") for s in results)}/6')
+    print('No reports or files were created.\n')
+    return 0 if all(s in ('PASS', 'PASS/PARTIAL') for s in results) else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

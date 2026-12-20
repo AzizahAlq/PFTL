@@ -1,0 +1,19 @@
+{
+  "seed": 1024,
+  "client": "client4",
+  "dataset": "CIC-ToN-IoT",
+  "method": "standalone",
+  "round": 8,
+  "accuracy": 0.761875,
+  "precision_macro": 0.7960099297947809,
+  "recall_macro": 0.761875,
+  "f1_macro": 0.7548062581072611,
+  "tn": 1421,
+  "fp": 979,
+  "fn": 164,
+  "tp": 2236,
+  "bytes_sent": 0,
+  "bytes_recv": 0,
+  "train_time_sec": 3.3974429169975338,
+  "parameters": 93
+}

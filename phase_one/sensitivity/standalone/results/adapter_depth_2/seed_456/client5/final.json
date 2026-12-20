@@ -1,0 +1,19 @@
+{
+  "seed": 456,
+  "client": "client5",
+  "dataset": "UNSW-NB15",
+  "method": "standalone",
+  "round": 8,
+  "accuracy": 0.875,
+  "precision_macro": 0.882959439631054,
+  "recall_macro": 0.875,
+  "f1_macro": 0.8743471066937913,
+  "tn": 1927,
+  "fp": 473,
+  "fn": 127,
+  "tp": 2273,
+  "bytes_sent": 0,
+  "bytes_recv": 0,
+  "train_time_sec": 2.466779709000548,
+  "parameters": 89
+}

@@ -1,0 +1,19 @@
+{
+  "seed": 1024,
+  "client": "client1",
+  "dataset": "CIC-IoT-2022",
+  "method": "standalone",
+  "round": 8,
+  "accuracy": 0.795625,
+  "precision_macro": 0.7978840054237701,
+  "recall_macro": 0.795625,
+  "f1_macro": 0.7952367942017156,
+  "tn": 1805,
+  "fp": 595,
+  "fn": 386,
+  "tp": 2014,
+  "bytes_sent": 0,
+  "bytes_recv": 0,
+  "train_time_sec": 3.1456178329972317,
+  "parameters": 237
+}

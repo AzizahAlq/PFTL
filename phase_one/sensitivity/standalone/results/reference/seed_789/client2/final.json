@@ -1,0 +1,19 @@
+{
+  "seed": 789,
+  "client": "client2",
+  "dataset": "CIC-BCCC-NRC-2024",
+  "method": "standalone",
+  "round": 8,
+  "accuracy": 0.5,
+  "precision_macro": 0.25,
+  "recall_macro": 0.5,
+  "f1_macro": 0.3333333333333333,
+  "tn": 2400,
+  "fp": 0,
+  "fn": 2400,
+  "tp": 0,
+  "bytes_sent": 0,
+  "bytes_recv": 0,
+  "train_time_sec": 3.1047540009985823,
+  "parameters": 69
+}

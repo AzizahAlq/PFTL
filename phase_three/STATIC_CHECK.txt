@@ -1,0 +1,2 @@
+Python files checked: 365
+Syntax failures: 0

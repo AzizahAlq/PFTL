@@ -1,0 +1,15 @@
+{
+    "source_dataset": "/nfs/aalqahtani/PFTL_Multi_class/M_PFTL_codes/Multi_class_Datasets/D1_CIC-ToN-IoT_new.csv",
+    "dataset_name": "CIC-ToN-IoT",
+    "client_prefix": "ton_iot_client",
+    "label_column": "Attack",
+    "number_of_clients": 10,
+    "number_of_classes": 10,
+    "seed": 45,
+    "partition_method": "Disjoint stratified partition using StratifiedKFold",
+    "original_samples": 200000,
+    "samples_per_client_approximately": 20000,
+    "no_overlap": true,
+    "all_samples_assigned": true,
+    "training_feature_note": "When Attack is the target, remove Attack, Label, and source_row_id from the model input features."
+}

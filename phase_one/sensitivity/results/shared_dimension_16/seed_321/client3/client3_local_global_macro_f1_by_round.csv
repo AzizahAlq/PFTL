@@ -1,0 +1,9 @@
+timestamp,method,dataset,seed,client,round,local_macro_f1,global_macro_f1
+2026-12-17 11:23:23,pftl_gamma_0.3,CIC-IoT-2023,321,client3,1,0.655298,0.611931
+2026-12-17 11:23:25,pftl_gamma_0.3,CIC-IoT-2023,321,client3,2,0.725798,0.71446
+2026-12-17 11:23:26,pftl_gamma_0.3,CIC-IoT-2023,321,client3,3,0.742107,0.740953
+2026-12-17 11:23:28,pftl_gamma_0.3,CIC-IoT-2023,321,client3,4,0.766993,0.763261
+2026-12-17 11:23:29,pftl_gamma_0.3,CIC-IoT-2023,321,client3,5,0.785036,0.773089
+2026-12-17 11:23:30,pftl_gamma_0.3,CIC-IoT-2023,321,client3,6,0.793442,0.795436
+2026-12-17 11:23:32,pftl_gamma_0.3,CIC-IoT-2023,321,client3,7,0.794417,0.798445
+2026-12-17 11:23:33,pftl_gamma_0.3,CIC-IoT-2023,321,client3,8,0.795427,0.798668

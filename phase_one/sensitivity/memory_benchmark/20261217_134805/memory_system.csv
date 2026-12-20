@@ -1,0 +1,3 @@
+method,seed,peak_total_rss_mib,wall_time_sec
+Standalone,64,742.359,33.562
+PFTL,64,3830.859,21.142

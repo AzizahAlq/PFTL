@@ -1,0 +1,14 @@
+method,seed,process,peak_rss_mib
+Standalone,64,client1,742.359
+Standalone,64,client2,728.672
+Standalone,64,client3,630.766
+Standalone,64,client4,614.781
+Standalone,64,client5,607.109
+Standalone,64,client6,692.359
+PFTL,64,aggregator,42.297
+PFTL,64,client1,685.734
+PFTL,64,client2,702.516
+PFTL,64,client3,638.188
+PFTL,64,client4,569.859
+PFTL,64,client5,569.688
+PFTL,64,client6,666.266

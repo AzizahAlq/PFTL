@@ -1,0 +1,9 @@
+timestamp,method,dataset,seed,client,round,bytes_sent,bytes_recv,rtt_sec,train_time_sec,server_round_after
+2026-12-17 13:48:47,pftl_gamma_0.3,UNSW-NB15,64,client5,0,263,343,1.002893,1.07401,1
+2026-12-17 13:48:49,pftl_gamma_0.3,UNSW-NB15,64,client5,1,263,343,1.007198,0.262213,2
+2026-12-17 13:48:50,pftl_gamma_0.3,UNSW-NB15,64,client5,2,263,343,1.006567,0.24413,3
+2026-12-17 13:48:52,pftl_gamma_0.3,UNSW-NB15,64,client5,3,263,343,1.007902,0.240626,4
+2026-12-17 13:48:53,pftl_gamma_0.3,UNSW-NB15,64,client5,4,263,343,1.007885,0.230415,5
+2026-12-17 13:48:55,pftl_gamma_0.3,UNSW-NB15,64,client5,5,263,343,1.006842,0.233699,6
+2026-12-17 13:48:56,pftl_gamma_0.3,UNSW-NB15,64,client5,6,263,343,1.010185,0.230781,7
+2026-12-17 13:48:58,pftl_gamma_0.3,UNSW-NB15,64,client5,7,263,343,1.009642,0.232205,8

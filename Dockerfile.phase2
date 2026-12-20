@@ -1,0 +1,24 @@
+# Linux NVIDIA GPU base; use the same TensorFlow release as the validated project.
+FROM tensorflow/tensorflow:2.16.2-gpu
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg TF_FORCE_GPU_ALLOW_GROWTH=true
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends python3-venv tmux rsync openssh-server && rm -rf /var/lib/apt/lists/*
+WORKDIR /opt/PFTL_2
+COPY phase_two/Experiment1/requirements_experiment1.txt /tmp/requirements/exp1.txt
+COPY phase_two/Experiment2/requirements_experiment2.txt /tmp/requirements/exp2.txt
+COPY phase_two/Experiment3/requirements_experiment3.txt /tmp/requirements/exp3.txt
+COPY phase_two/Experiment4/requirements_experiment4.txt /tmp/requirements/exp4.txt
+COPY phase_two/Phase2_PFTL_Studies/requirements.txt /tmp/requirements/studies.txt
+# Independent environments: avoid incompatible scikit-learn constraints.
+RUN python -m venv /opt/venvs/exp1 && /opt/venvs/exp1/bin/python -m pip install --no-cache-dir -r /tmp/requirements/exp1.txt -r /tmp/requirements/studies.txt && /opt/venvs/exp1/bin/python -m pip check
+RUN python -m venv /opt/venvs/aligned && /opt/venvs/aligned/bin/python -m pip install --no-cache-dir -r /tmp/requirements/exp2.txt -r /tmp/requirements/exp3.txt -r /tmp/requirements/exp4.txt && /opt/venvs/aligned/bin/python -m pip check
+COPY phase_two/Experiment1 /opt/PFTL_2/phase_two/Experiment1
+COPY phase_two/Experiment2 /opt/PFTL_2/phase_two/Experiment2
+COPY phase_two/Experiment3 /opt/PFTL_2/phase_two/Experiment3
+COPY phase_two/Experiment4 /opt/PFTL_2/phase_two/Experiment4
+COPY phase_two/Phase2_PFTL_Studies /opt/PFTL_2/phase_two/Phase2_PFTL_Studies
+COPY phase2-entrypoint.sh /usr/local/bin/phase2-run
+RUN chmod 755 /usr/local/bin/phase2-run && \
+    for e in Experiment1 Phase2_PFTL_Studies; do PATH="/opt/venvs/exp1/bin:$PATH" bash "phase_two/$e/regenerate_proto.sh" || exit 1; done && \
+    for e in Experiment2 Experiment3 Experiment4; do PATH="/opt/venvs/aligned/bin:$PATH" bash "phase_two/$e/regenerate_proto.sh" || exit 1; done && \
+    mkdir -p /data /splits /results
+CMD ["bash"]

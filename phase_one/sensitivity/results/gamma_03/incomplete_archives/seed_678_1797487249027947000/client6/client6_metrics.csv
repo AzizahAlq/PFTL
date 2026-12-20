@@ -1,0 +1,2 @@
+timestamp,method,dataset,seed,client,round,phase,acc,prec_macro,rec_macro,f1_macro,prec_weighted,rec_weighted,f1_weighted,prec0,rec0,f10,prec1,rec1,f11,tn,fp,fn,tp
+2026-12-17 08:59:01,pftl_gamma_0.3,CICIDS-2017,678,client6,0,local_after_training,0.583909,0.56497,0.538619,0.507249,0.569148,0.583909,0.534961,0.594274,0.85625,0.701605,0.535666,0.220988,0.312893,2055,345,1403,398
