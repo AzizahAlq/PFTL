@@ -1,0 +1,12 @@
+{
+  "local_mapping": {
+    "BENIGN": 0,
+    "DoS GoldenEye": 1,
+    "DoS slowloris": 2
+  },
+  "global_semantic_mapping": {
+    "BENIGN": 0,
+    "DoS GoldenEye": 7,
+    "DoS slowloris": 8
+  }
+}

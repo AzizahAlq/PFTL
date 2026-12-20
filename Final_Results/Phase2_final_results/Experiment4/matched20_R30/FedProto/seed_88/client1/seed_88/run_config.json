@@ -1,0 +1,44 @@
+{
+    "client_id": "client1",
+    "method": "FedProto",
+    "architecture": "MLP",
+    "seed": 88,
+    "dataset": "/root/PFTL_2/datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000/client01.csv",
+    "classes": [
+        "BENIGN",
+        "DDoS",
+        "PortScan"
+    ],
+    "local_classifier_mapping": {
+        "BENIGN": 0,
+        "DDoS": 1,
+        "PortScan": 2
+    },
+    "global_prototype_mapping": {
+        "BENIGN": 0,
+        "DDoS": 1,
+        "PortScan": 2
+    },
+    "split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "rounds": 30,
+    "local_epochs_per_round": 1,
+    "total_local_epochs": 30,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "private_adapter_dim": 8,
+    "prototype_dim": 8,
+    "prototype_lambda": 1.0,
+    "classifier": "Dense(3), logits",
+    "classification_loss": "SparseCategoricalCrossentropy(from_logits=True)",
+    "prototype_loss": "Mean squared Euclidean distance",
+    "optimizer": "Adam",
+    "clipnorm": 1.0,
+    "preprocessing": "Train-only median imputation + train-only StandardScaler",
+    "semantic_overlap": "BENIGN shared across clients; attack classes disjoint",
+    "communication": "Class prototypes only",
+    "communication_rounds": 30
+}

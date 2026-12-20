@@ -1,0 +1,2 @@
+run_id,seed,client_id,method,architecture,dataset,status,rounds_completed,start_timestamp,end_timestamp,error_message
+client4_seed77_3839d998c31543e396015fce798445ad,77,client4,PFTL,Transformer,/root/PFTL_2/datasets/phase_two_datasets/ton_iot_10_virtual_clients/ton_iot_client04.csv,completed,50,2026-12-20T01:02:31.421596+00:00,2026-12-20T01:08:14.452833+00:00,

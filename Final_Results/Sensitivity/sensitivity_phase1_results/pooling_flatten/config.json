@@ -1,0 +1,10 @@
+{
+  "PRIVATE_DIM": "4",
+  "SHARED_DIM": "4",
+  "GAMMA_GLOBAL": "0.3",
+  "POOLING": "flatten",
+  "ADAPTER_DEPTH": "1",
+  "SHARED_DEPTH": "1",
+  "split_seed": 42,
+  "rounds": 8
+}

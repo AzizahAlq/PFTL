@@ -1,0 +1,13 @@
+aggregator,mean,mean,mean,mean,median,median,median,median,trimmed_mean,trimmed_mean,trimmed_mean,trimmed_mean
+malicious_count,0,1,2,3,0,1,2,3,0,1,2,3
+seed,,,,,,,,,,,,
+64,True,True,True,True,True,True,True,True,True,True,True,True
+256,True,True,True,True,True,True,True,True,True,True,True,True
+321,True,True,True,True,True,True,True,True,True,True,True,True
+456,True,True,True,True,True,True,True,True,True,True,True,True
+567,True,True,True,True,True,True,True,True,True,True,True,True
+678,True,True,True,True,True,True,True,True,True,True,True,True
+789,True,True,True,True,True,True,True,True,True,True,True,True
+1024,True,True,True,True,True,True,True,True,True,True,True,True
+2048,True,True,True,True,True,True,True,True,True,True,True,True
+3141,True,True,True,True,True,True,True,True,True,True,True,True

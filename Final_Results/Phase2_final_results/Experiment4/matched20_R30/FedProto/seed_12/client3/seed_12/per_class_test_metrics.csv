@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client3,FedProto,LSTM,12,0,BENIGN,0.9635036496350365,0.88,0.9198606271777003,150
+client3,FedProto,LSTM,12,1,SSH-Patator,0.9731543624161074,0.9666666666666667,0.9698996655518395,150
+client3,FedProto,LSTM,12,2,DoS Hulk,0.9146341463414634,1.0,0.9554140127388535,150

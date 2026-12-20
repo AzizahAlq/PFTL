@@ -1,0 +1,4 @@
+,BENIGN,DoS Slowhttptest,Web Attack - Brute Force
+BENIGN,147,1,2
+DoS Slowhttptest,0,150,0
+Web Attack - Brute Force,3,0,147

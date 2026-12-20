@@ -1,0 +1,2 @@
+timestamp,method,dataset,seed,client,round,phase,acc,prec_bin,rec_bin,f1_bin,prec_macro,rec_macro,f1_macro,prec_weighted,rec_weighted,f1_weighted,prec0,rec0,f10,prec1,rec1,f11,tn,fp,fn,tp
+2026-12-17 08:57:00,pftl_gamma_0.3,CIC-IoT-2022,678,client1,0,local_after_training,0.673542,0.720721,0.566667,0.634476,0.68185,0.673542,0.66977,0.68185,0.673542,0.66977,0.64298,0.780417,0.705063,0.720721,0.566667,0.634476,1873,527,1040,1360

@@ -1,0 +1,15 @@
+{
+  "seed": 64,
+  "client_id": "client1",
+  "split": "held_out_test",
+  "embedding_dimension": 8,
+  "sample_count": 5000,
+  "class_count_observed": 10,
+  "class_count_expected": 10,
+  "sample_selection": "shared_stratified_test_5000",
+  "quantitative_space": "original_prototype_embedding_8d",
+  "silhouette_score": 0.2961643934249878,
+  "davies_bouldin_score": 5.954593111986343,
+  "calinski_harabasz_score": 2483.0853297360254,
+  "analysis_warning": null
+}

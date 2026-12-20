@@ -1,0 +1,14 @@
+{
+  "method": "PFTL",
+  "seed": 42,
+  "rounds": 30,
+  "clients": [
+    "client1",
+    "client2",
+    "client3",
+    "client4",
+    "client5"
+  ],
+  "status": "completed",
+  "elapsed_seconds": 64.6622672630474
+}

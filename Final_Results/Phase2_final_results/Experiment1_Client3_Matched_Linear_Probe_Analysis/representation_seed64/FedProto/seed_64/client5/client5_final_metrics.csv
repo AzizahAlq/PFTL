@@ -1,0 +1,2 @@
+seed,client_id,dataset,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,best_round,best_validation_macro_f1,convergence_round,convergence_time_sec,total_experiment_time_sec,average_round_time_sec
+64,client5,CIC-BCCC-NRC-2024,0.7712820512820513,0.5186667293353119,0.5556500700375009,0.5132604351437021,0.7911462734227449,0.7712820512820513,0.7675380345813921,15,0.5577724150406758,13,1307.9597488330037,2063.4730213749863,102.59410688549542

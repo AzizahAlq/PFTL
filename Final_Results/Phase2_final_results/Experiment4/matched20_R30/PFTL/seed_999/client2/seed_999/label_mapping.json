@@ -1,0 +1,12 @@
+{
+  "local_mapping": {
+    "BENIGN": 0,
+    "Bot": 1,
+    "FTP-Patator": 2
+  },
+  "global_semantic_mapping": {
+    "BENIGN": 0,
+    "Bot": 3,
+    "FTP-Patator": 4
+  }
+}

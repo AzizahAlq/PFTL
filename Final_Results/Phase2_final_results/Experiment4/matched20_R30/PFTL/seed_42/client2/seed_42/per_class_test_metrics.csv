@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client2,PFTL,CNN,42,0,BENIGN,0.9652173913043478,0.74,0.8377358490566038,150
+client2,PFTL,CNN,42,1,Bot,0.6266094420600858,0.9733333333333334,0.762402088772846,150
+client2,PFTL,CNN,42,2,FTP-Patator,1.0,0.68,0.8095238095238095,150

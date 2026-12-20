@@ -1,0 +1,1 @@
+RuntimeError: Aggregator exited during startup; see aggregator/server.log

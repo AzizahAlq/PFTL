@@ -1,0 +1,2 @@
+rounds,n_shadow,n_heldout,roc_auc,ci_lower,ci_upper,accuracy,f1,omitted
+5,20,20,0.56,0.29,0.81,0.55,0.6086956521739131,0

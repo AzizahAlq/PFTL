@@ -1,0 +1,168 @@
+{
+  "round": 50,
+  "proto_dim": 8,
+  "number_of_global_prototypes": 10,
+  "classes": {
+    "0": {
+      "semantic_label": "Benign",
+      "count": 53702,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.416055679321289
+    },
+    "1": {
+      "semantic_label": "xss",
+      "count": 52017,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.512002468109131
+    },
+    "2": {
+      "semantic_label": "password",
+      "count": 8308,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.56433367729187
+    },
+    "3": {
+      "semantic_label": "injection",
+      "count": 6819,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.5477240085601807
+    },
+    "4": {
+      "semantic_label": "ransomware",
+      "count": 3015,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 3.1907455921173096
+    },
+    "5": {
+      "semantic_label": "scanning",
+      "count": 903,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.5410985946655273
+    },
+    "6": {
+      "semantic_label": "backdoor",
+      "count": 692,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.1775941848754883
+    },
+    "7": {
+      "semantic_label": "mitm",
+      "count": 322,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.4807872772216797
+    },
+    "8": {
+      "semantic_label": "ddos",
+      "count": 128,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.272678852081299
+    },
+    "9": {
+      "semantic_label": "dos",
+      "count": 94,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6",
+        "client7",
+        "client8",
+        "client9"
+      ],
+      "prototype_l2_norm": 2.311192750930786
+    }
+  },
+  "timestamp": "2026-12-20 01:18:21"
+}

@@ -1,0 +1,4 @@
+,BENIGN,DDoS,PortScan
+BENIGN,146,2,2
+DDoS,0,150,0
+PortScan,1,0,149

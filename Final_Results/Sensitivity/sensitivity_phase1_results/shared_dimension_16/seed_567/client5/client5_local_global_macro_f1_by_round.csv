@@ -1,0 +1,9 @@
+timestamp,method,dataset,seed,client,round,local_macro_f1,global_macro_f1
+2026-12-17 11:24:05,pftl_gamma_0.3,UNSW-NB15,567,client5,1,0.558458,0.553835
+2026-12-17 11:24:07,pftl_gamma_0.3,UNSW-NB15,567,client5,2,0.619908,0.617549
+2026-12-17 11:24:08,pftl_gamma_0.3,UNSW-NB15,567,client5,3,0.668745,0.664021
+2026-12-17 11:24:09,pftl_gamma_0.3,UNSW-NB15,567,client5,4,0.708587,0.707249
+2026-12-17 11:24:11,pftl_gamma_0.3,UNSW-NB15,567,client5,5,0.732215,0.73084
+2026-12-17 11:24:12,pftl_gamma_0.3,UNSW-NB15,567,client5,6,0.758333,0.75392
+2026-12-17 11:24:14,pftl_gamma_0.3,UNSW-NB15,567,client5,7,0.779362,0.772181
+2026-12-17 11:24:15,pftl_gamma_0.3,UNSW-NB15,567,client5,8,0.791425,0.78636

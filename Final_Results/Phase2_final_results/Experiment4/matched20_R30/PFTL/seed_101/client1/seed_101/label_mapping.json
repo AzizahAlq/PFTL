@@ -1,0 +1,12 @@
+{
+  "local_mapping": {
+    "BENIGN": 0,
+    "DDoS": 1,
+    "PortScan": 2
+  },
+  "global_semantic_mapping": {
+    "BENIGN": 0,
+    "DDoS": 1,
+    "PortScan": 2
+  }
+}

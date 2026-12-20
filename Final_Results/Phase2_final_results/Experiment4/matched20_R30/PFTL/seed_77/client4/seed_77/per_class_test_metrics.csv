@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client4,PFTL,Transformer,77,0,BENIGN,0.9337748344370861,0.94,0.9368770764119602,150
+client4,PFTL,Transformer,77,1,DoS GoldenEye,0.9866666666666667,0.9866666666666667,0.9866666666666667,150
+client4,PFTL,Transformer,77,2,DoS slowloris,0.9395973154362416,0.9333333333333333,0.9364548494983278,150

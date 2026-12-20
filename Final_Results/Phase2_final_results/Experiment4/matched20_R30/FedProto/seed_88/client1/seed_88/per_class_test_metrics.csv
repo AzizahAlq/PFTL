@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,global_semantic_id,class_name,precision,recall,f1,support
+client1,FedProto,MLP,88,0,0,BENIGN,0.9931972789115646,0.9733333333333334,0.9831649831649831,150
+client1,FedProto,MLP,88,1,1,DDoS,0.9868421052631579,1.0,0.9933774834437086,150
+client1,FedProto,MLP,88,2,2,PortScan,0.9867549668874173,0.9933333333333333,0.9900332225913622,150

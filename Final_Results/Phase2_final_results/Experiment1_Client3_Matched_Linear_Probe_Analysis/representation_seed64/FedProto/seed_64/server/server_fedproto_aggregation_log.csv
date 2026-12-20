@@ -1,0 +1,21 @@
+server_round_after_aggregation,clients_used,num_clients_used,total_client_training_samples,number_of_global_prototypes,number_of_shared_classes,number_of_single_contributor_classes,bytes_received_round,aggregation_time_sec,round_duration_sec,experiment_elapsed_sec,snapshot_file,timestamp
+1,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000373,72.288113,72.288113,global_prototypes_round_001.pkl,2026-12-20 19:49:53
+2,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000363,68.206413,170.434076,global_prototypes_round_002.pkl,2026-12-20 19:51:31
+3,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000326,66.036625,262.610732,global_prototypes_round_003.pkl,2026-12-20 19:53:03
+4,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000316,68.679266,359.221762,global_prototypes_round_004.pkl,2026-12-20 19:54:40
+5,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000305,69.070663,457.918087,global_prototypes_round_005.pkl,2026-12-20 19:56:19
+6,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000298,71.054589,556.914367,global_prototypes_round_006.pkl,2026-12-20 19:57:58
+7,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000305,71.894417,660.163280,global_prototypes_round_007.pkl,2026-12-20 19:59:41
+8,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000321,67.131645,754.618543,global_prototypes_round_008.pkl,2026-12-20 20:01:15
+9,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000381,69.796851,855.014655,global_prototypes_round_009.pkl,2026-12-20 20:02:56
+10,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000329,72.040770,956.544887,global_prototypes_round_010.pkl,2026-12-20 20:04:37
+11,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000336,77.931970,1066.126655,global_prototypes_round_011.pkl,2026-12-20 20:06:27
+12,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000347,75.704994,1175.507508,global_prototypes_round_012.pkl,2026-12-20 20:08:16
+13,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000324,72.382153,1277.732205,global_prototypes_round_013.pkl,2026-12-20 20:09:58
+14,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000416,78.330724,1391.317371,global_prototypes_round_014.pkl,2026-12-20 20:11:52
+15,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000305,74.268086,1497.259302,global_prototypes_round_015.pkl,2026-12-20 20:13:38
+16,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000342,71.827143,1605.338447,global_prototypes_round_016.pkl,2026-12-20 20:15:26
+17,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000336,72.300413,1709.346729,global_prototypes_round_017.pkl,2026-12-20 20:17:10
+18,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000339,77.068941,1819.283311,global_prototypes_round_018.pkl,2026-12-20 20:19:00
+19,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000339,80.504770,1928.404656,global_prototypes_round_019.pkl,2026-12-20 20:20:49
+20,"client1,client2,client3,client4,client5,client6",6,717590,61,22,39,9901,0.000346,69.297798,2026.071454,global_prototypes_round_020.pkl,2026-12-20 20:22:27

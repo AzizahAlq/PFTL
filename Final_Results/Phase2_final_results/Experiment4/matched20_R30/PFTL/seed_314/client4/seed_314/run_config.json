@@ -1,0 +1,60 @@
+{
+    "client_id": "client4",
+    "method": "PFTL",
+    "architecture": "Transformer",
+    "seed": 314,
+    "dataset": "/root/PFTL_2/datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000/client04.csv",
+    "classes": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS slowloris"
+    ],
+    "local_label_mapping": {
+        "BENIGN": 0,
+        "DoS GoldenEye": 1,
+        "DoS slowloris": 2
+    },
+    "global_semantic_mapping": {
+        "BENIGN": 0,
+        "DoS GoldenEye": 7,
+        "DoS slowloris": 8
+    },
+    "split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "num_rounds": 30,
+    "epochs_per_round": 1,
+    "total_local_epochs": 30,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "private_adapter_dim": 8,
+    "interface_dim": 8,
+    "epsilon": 0.001,
+    "gamma_global_init": 0.5,
+    "eta": 0.05,
+    "tau": 0.05,
+    "gamma_min": 0.1,
+    "gamma_max": 0.9,
+    "gate_accepts": 14,
+    "gate_rejects": 16,
+    "gate_acceptance_rate": 0.4666666666666667,
+    "final_gamma_global": 0.34448058683778715,
+    "transformer": {
+        "d_model": 32,
+        "num_heads": 4,
+        "key_dim": 8,
+        "ff_dim": 64,
+        "attention_dropout": 0.1,
+        "num_blocks": 1,
+        "feature_identity_embedding": true
+    },
+    "architecture_details": "Projection(32)+FeatureIDEmbedding-TransformerBlock(4 heads,key_dim=8,FF=64)-GAP-Dense(32)-Dropout(0.25)-Adapter(8)-SharedDense(8)-Dense(3 logits)",
+    "classifier": "Dense(3), logits",
+    "loss": "SparseCategoricalCrossentropy(from_logits=True)",
+    "optimizer": "Adam",
+    "clipnorm": 1.0,
+    "preprocessing": "Train-only median imputation + train-only StandardScaler",
+    "communication_measurement": "Serialized client-upload shared-layer payload only"
+}

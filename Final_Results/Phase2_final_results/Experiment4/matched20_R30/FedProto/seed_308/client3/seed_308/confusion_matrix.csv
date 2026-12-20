@@ -1,0 +1,4 @@
+,BENIGN,SSH-Patator,DoS Hulk
+BENIGN,143,2,5
+SSH-Patator,0,147,3
+DoS Hulk,1,0,149

@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client2,FedProto,CNN,5,0,BENIGN,0.9384615384615385,0.4066666666666667,0.5674418604651162,150
+client2,FedProto,CNN,5,1,Bot,0.5177304964539007,0.9733333333333334,0.6759259259259259,150
+client2,FedProto,CNN,5,2,FTP-Patator,0.9902912621359223,0.68,0.8063241106719368,150

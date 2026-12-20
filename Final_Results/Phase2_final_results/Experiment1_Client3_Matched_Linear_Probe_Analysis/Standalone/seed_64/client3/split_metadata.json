@@ -1,0 +1,11 @@
+{
+  "seed": 64,
+  "dataset": "/Users/azizahalq/Desktop/PFTL_2/datasets/phase_two_datasets/experment1_mapped/D3_UNSW-NB15_FedProto_mapped.csv",
+  "dataset_sha256": "7cc5304d8bf2ae389c908e241409ac8054c641a60fe94a0a474392115803f14b",
+  "rows": 140969,
+  "train": 98677,
+  "validation": 21146,
+  "test": 21146,
+  "common_test_samples": 5000,
+  "common_test_original_row_ids_sha256": "03e86f0dc2c5a3a90a6c76836dc5e54a8fc8d30c5b10e9947bbe457a5dd2329e"
+}

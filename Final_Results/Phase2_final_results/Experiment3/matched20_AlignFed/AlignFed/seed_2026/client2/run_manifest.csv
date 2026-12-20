@@ -1,0 +1,2 @@
+run_id,seed,client_id,method,architecture,dataset,status,rounds_completed,start_timestamp,end_timestamp,error_message
+client2_seed2026_95d345a88ff8,2026,client2,AlignFed,CNN,/root/PFTL_2/datasets/phase_two_datasets/ton_iot_10_virtual_clients/ton_iot_client02.csv,completed,50,2026-12-20T02:55:39.201429+00:00,2026-12-20T03:11:53.650381+00:00,

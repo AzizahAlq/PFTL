@@ -1,0 +1,9 @@
+timestamp,method,dataset,seed,client,round,bytes_sent,bytes_recv,rtt_sec,train_time_sec,server_round_after
+2026-12-17 12:47:53,pftl_gamma_1.0,CICIDS-2017,256,client6,0,263,343,1.006629,1.076077,1
+2026-12-17 12:47:54,pftl_gamma_1.0,CICIDS-2017,256,client6,1,263,343,1.006814,0.280876,2
+2026-12-17 12:47:56,pftl_gamma_1.0,CICIDS-2017,256,client6,2,263,343,1.003495,0.278265,3
+2026-12-17 12:47:57,pftl_gamma_1.0,CICIDS-2017,256,client6,3,263,343,1.006546,0.273141,4
+2026-12-17 12:47:59,pftl_gamma_1.0,CICIDS-2017,256,client6,4,263,343,1.003105,0.271983,5
+2026-12-17 12:48:00,pftl_gamma_1.0,CICIDS-2017,256,client6,5,263,343,1.00641,0.267786,6
+2026-12-17 12:48:02,pftl_gamma_1.0,CICIDS-2017,256,client6,6,263,343,1.006463,0.259606,7
+2026-12-17 12:48:03,pftl_gamma_1.0,CICIDS-2017,256,client6,7,263,343,1.002725,0.258334,8

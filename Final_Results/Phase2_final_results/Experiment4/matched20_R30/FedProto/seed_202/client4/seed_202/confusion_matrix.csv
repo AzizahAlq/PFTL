@@ -1,0 +1,4 @@
+,BENIGN,DoS GoldenEye,DoS slowloris
+BENIGN,143,1,6
+DoS GoldenEye,2,148,0
+DoS slowloris,6,0,144

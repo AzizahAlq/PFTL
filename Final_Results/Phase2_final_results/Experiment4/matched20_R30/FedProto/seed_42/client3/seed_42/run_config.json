@@ -1,0 +1,44 @@
+{
+    "client_id": "client3",
+    "method": "FedProto",
+    "architecture": "LSTM",
+    "seed": 42,
+    "dataset": "/root/PFTL_2/datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000/client03.csv",
+    "classes": [
+        "BENIGN",
+        "SSH-Patator",
+        "DoS Hulk"
+    ],
+    "label_mapping": {
+        "BENIGN": 0,
+        "SSH-Patator": 1,
+        "DoS Hulk": 2
+    },
+    "split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "epochs": 30,
+    "rounds": 30,
+    "local_epochs": 1,
+    "prototype_dim": 8,
+    "proto_lambda": 1.0,
+    "server_address": "127.0.0.1:44949",
+    "global_semantic_mapping": {
+        "BENIGN": 0,
+        "SSH-Patator": 5,
+        "DoS Hulk": 6
+    },
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "private_adapter_dim": 8,
+    "interface_dim": 8,
+    "architecture_details": "LSTM(64)-BN-Dropout(0.25)-Dense(32)-Adapter(8)-PrototypeRep(8)-Dense(3 logits)",
+    "classifier": "Dense(3), logits",
+    "loss": "SparseCategoricalCrossentropy(from_logits=True)",
+    "optimizer": "Adam",
+    "clipnorm": 1.0,
+    "preprocessing": "Train-only median imputation + train-only StandardScaler",
+    "communication_rounds": 30
+}

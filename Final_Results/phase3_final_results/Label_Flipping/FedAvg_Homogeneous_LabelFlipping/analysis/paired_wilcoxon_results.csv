@@ -1,0 +1,5 @@
+malicious_count,comparison,n_paired_seeds,mean_difference,p_value
+0,median_vs_mean,10,0.0009328737180996916,1.0
+1,median_vs_mean,10,0.020207634656567487,0.01953125
+2,median_vs_mean,10,0.11706728894330558,0.001953125
+3,median_vs_mean,10,0.21851291580235302,0.001953125

@@ -1,0 +1,3 @@
+method,train_time_sec_per_round,federation_runtime_sec
+FedProto,3.733401709975675,123.6186308454955
+PFTL,1.7122429600975786,60.30039605738129

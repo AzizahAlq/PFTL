@@ -1,0 +1,2 @@
+seed,client_id,dataset,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,best_round,best_validation_macro_f1,convergence_round,convergence_time_sec,total_experiment_time_sec,average_round_time_sec
+64,client3,UNSW-NB15,0.6975787382956588,0.5529882835034322,0.6780769054254239,0.5803963341918593,0.804379452153294,0.6975787382956588,0.7323186774414097,15,0.6061985352372085,15,1526.0434404580155,2058.969149167009,102.6407663875012

@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client4,FedProto,Transformer,42,0,BENIGN,0.935064935064935,0.96,0.9473684210526315,150
+client4,FedProto,Transformer,42,1,DoS GoldenEye,1.0,0.9866666666666667,0.9932885906040269,150
+client4,FedProto,Transformer,42,2,DoS slowloris,0.9594594594594594,0.9466666666666667,0.9530201342281879,150

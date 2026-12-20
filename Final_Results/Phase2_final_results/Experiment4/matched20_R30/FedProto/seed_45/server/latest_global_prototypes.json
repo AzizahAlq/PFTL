@@ -1,0 +1,123 @@
+{
+  "server_round": 30,
+  "proto_dim": 8,
+  "global_label_mapping": {
+    "0": "BENIGN",
+    "1": "DDoS",
+    "2": "PortScan",
+    "3": "Bot",
+    "4": "FTP-Patator",
+    "5": "SSH-Patator",
+    "6": "DoS Hulk",
+    "7": "DoS GoldenEye",
+    "8": "DoS slowloris",
+    "9": "DoS Slowhttptest",
+    "10": "Web Attack - Brute Force"
+  },
+  "global_prototypes": {
+    "0": {
+      "semantic_label": "BENIGN",
+      "count": 3500,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5"
+      ],
+      "num_contributors": 5,
+      "prototype_l2_norm": 2.5211291313171387
+    },
+    "1": {
+      "semantic_label": "DDoS",
+      "count": 700,
+      "contributors": [
+        "client1"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 2.5661139488220215
+    },
+    "2": {
+      "semantic_label": "PortScan",
+      "count": 700,
+      "contributors": [
+        "client1"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 2.3607141971588135
+    },
+    "3": {
+      "semantic_label": "Bot",
+      "count": 700,
+      "contributors": [
+        "client2"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 10.423710823059082
+    },
+    "4": {
+      "semantic_label": "FTP-Patator",
+      "count": 700,
+      "contributors": [
+        "client2"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 10.240983963012695
+    },
+    "5": {
+      "semantic_label": "SSH-Patator",
+      "count": 700,
+      "contributors": [
+        "client3"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 1.4583358764648438
+    },
+    "6": {
+      "semantic_label": "DoS Hulk",
+      "count": 700,
+      "contributors": [
+        "client3"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 0.6169803738594055
+    },
+    "7": {
+      "semantic_label": "DoS GoldenEye",
+      "count": 700,
+      "contributors": [
+        "client4"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 2.460625171661377
+    },
+    "8": {
+      "semantic_label": "DoS slowloris",
+      "count": 700,
+      "contributors": [
+        "client4"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 1.8854600191116333
+    },
+    "9": {
+      "semantic_label": "DoS Slowhttptest",
+      "count": 700,
+      "contributors": [
+        "client5"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 2.3461532592773438
+    },
+    "10": {
+      "semantic_label": "Web Attack - Brute Force",
+      "count": 700,
+      "contributors": [
+        "client5"
+      ],
+      "num_contributors": 1,
+      "prototype_l2_norm": 3.0807747840881348
+    }
+  },
+  "timestamp": "2026-12-19T20:13:13"
+}

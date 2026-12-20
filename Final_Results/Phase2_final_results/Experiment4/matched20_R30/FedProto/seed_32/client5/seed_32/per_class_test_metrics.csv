@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client5,FedProto,MLP,32,0,BENIGN,0.9797297297297297,0.9666666666666667,0.9731543624161074,150
+client5,FedProto,MLP,32,1,DoS Slowhttptest,0.9933774834437086,1.0,0.9966777408637874,150
+client5,FedProto,MLP,32,2,Web Attack - Brute Force,0.9735099337748344,0.98,0.9767441860465116,150

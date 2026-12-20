@@ -1,0 +1,2 @@
+seed,client_id,dataset,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,best_round,best_validation_macro_f1,convergence_round,convergence_time_sec,total_experiment_time_sec,average_round_time_sec
+64,client4,CIC-IDS-2017,0.9039,0.7470327782178092,0.8418253384796559,0.7394547754192624,0.9607623443577482,0.9039,0.9257210799758034,19,0.761971571461029,15,1527.8780302079977,2063.987611999997,102.64598338540236

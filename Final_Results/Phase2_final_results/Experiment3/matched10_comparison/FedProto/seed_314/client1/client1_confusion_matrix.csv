@@ -1,0 +1,11 @@
+,Benign,xss,password,injection,ransomware,scanning,backdoor,mitm,ddos,dos
+Benign,1229,14,7,10,1,13,0,1,4,0
+xss,39,647,222,189,0,142,0,0,0,0
+password,9,30,122,36,0,1,0,0,0,0
+injection,14,41,67,34,0,6,0,0,0,0
+ransomware,2,0,0,0,70,0,0,0,0,0
+scanning,0,4,9,3,0,5,0,0,0,0
+backdoor,0,0,0,0,0,0,16,0,0,0
+mitm,0,0,0,0,0,0,0,4,4,0
+ddos,0,0,0,0,0,0,0,0,3,0
+dos,0,0,0,0,0,0,0,0,2,0

@@ -1,0 +1,2 @@
+method,attacker_view,round,n_shadow,n_heldout,accuracy,roc_auc,tn,fp,fn,tp
+FedProto,prototype_only,final,40,40,0.55,0.6074999999999999,12,8,10,10

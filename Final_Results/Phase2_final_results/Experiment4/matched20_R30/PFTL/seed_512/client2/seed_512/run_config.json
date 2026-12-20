@@ -1,0 +1,51 @@
+{
+    "client_id": "client2",
+    "method": "PFTL",
+    "architecture": "CNN",
+    "seed": 512,
+    "dataset": "/root/PFTL_2/datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000/client02.csv",
+    "classes": [
+        "BENIGN",
+        "Bot",
+        "FTP-Patator"
+    ],
+    "local_label_mapping": {
+        "BENIGN": 0,
+        "Bot": 1,
+        "FTP-Patator": 2
+    },
+    "global_semantic_mapping": {
+        "BENIGN": 0,
+        "Bot": 3,
+        "FTP-Patator": 4
+    },
+    "split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "num_rounds": 30,
+    "epochs_per_round": 1,
+    "total_local_epochs": 30,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "private_adapter_dim": 8,
+    "interface_dim": 8,
+    "epsilon": 0.001,
+    "gamma_global_init": 0.5,
+    "eta": 0.05,
+    "tau": 0.05,
+    "gamma_min": 0.1,
+    "gamma_max": 0.9,
+    "gate_accepts": 0,
+    "gate_rejects": 30,
+    "gate_acceptance_rate": 0.0,
+    "final_gamma_global": 0.2430001483199146,
+    "architecture_details": "Conv1D(32)-BN-MaxPool-Dropout(0.25)-Conv1D(64)-BN-GAP-Adapter(8)-SharedDense(8)-Dense(3 logits)",
+    "classifier": "Dense(3), logits",
+    "loss": "SparseCategoricalCrossentropy(from_logits=True)",
+    "optimizer": "Adam",
+    "clipnorm": 1.0,
+    "preprocessing": "Train-only median imputation + train-only StandardScaler",
+    "communication_measurement": "Serialized client-upload shared-layer payload only"
+}

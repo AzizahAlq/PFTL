@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client5,PFTL,MLP,32,0,BENIGN,0.9865771812080537,0.98,0.9832775919732442,150
+client5,PFTL,MLP,32,1,DoS Slowhttptest,0.9868421052631579,1.0,0.9933774834437086,150
+client5,PFTL,MLP,32,2,Web Attack - Brute Force,0.9865771812080537,0.98,0.9832775919732442,150

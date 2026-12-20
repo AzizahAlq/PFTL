@@ -1,0 +1,529 @@
+{
+  "round": 20,
+  "proto_dim": 8,
+  "number_of_global_prototypes": 61,
+  "classes": {
+    "0": {
+      "semantic_label": "BENIGN",
+      "count": 241527,
+      "contributors": [
+        "client1",
+        "client2",
+        "client3",
+        "client4",
+        "client5",
+        "client6"
+      ],
+      "prototype_l2_norm": 12.308523178100586
+    },
+    "1": {
+      "semantic_label": "BACKDOOR",
+      "count": 763,
+      "contributors": [
+        "client1"
+      ],
+      "prototype_l2_norm": 10.904523849487305
+    },
+    "2": {
+      "semantic_label": "BACKDOOR_MALWARE",
+      "count": 29,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 12.277606010437012
+    },
+    "3": {
+      "semantic_label": "BOT",
+      "count": 1367,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 14.090264320373535
+    },
+    "4": {
+      "semantic_label": "BROWSER_HIJACKING",
+      "count": 58,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 12.154603958129883
+    },
+    "5": {
+      "semantic_label": "COMMAND_INJECTION",
+      "count": 51,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 12.392683029174805
+    },
+    "6": {
+      "semantic_label": "DDOS",
+      "count": 9132,
+      "contributors": [
+        "client1",
+        "client4"
+      ],
+      "prototype_l2_norm": 29.664398193359375
+    },
+    "7": {
+      "semantic_label": "DDOS_ACK_FRAGMENTATION",
+      "count": 17016,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 18.135147094726562
+    },
+    "8": {
+      "semantic_label": "DDOS_HTTP_FLOOD",
+      "count": 14292,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 13.206194877624512
+    },
+    "9": {
+      "semantic_label": "DDOS_ICMP_FLOOD",
+      "count": 17980,
+      "contributors": [
+        "client2",
+        "client5",
+        "client6"
+      ],
+      "prototype_l2_norm": 14.961813926696777
+    },
+    "10": {
+      "semantic_label": "DDOS_ICMP_FRAGMENTATION",
+      "count": 7219,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 13.40255069732666
+    },
+    "11": {
+      "semantic_label": "DDOS_PSHACK_FLOOD",
+      "count": 9590,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 28.18123435974121
+    },
+    "12": {
+      "semantic_label": "DDOS_RSTFIN_FLOOD",
+      "count": 9261,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 21.317089080810547
+    },
+    "13": {
+      "semantic_label": "DDOS_SLOWLORIS",
+      "count": 248,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 21.447725296020508
+    },
+    "14": {
+      "semantic_label": "DDOS_SYNONYMOUS_IP_FLOOD",
+      "count": 8372,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 31.346481323242188
+    },
+    "15": {
+      "semantic_label": "DDOS_SYN_FLOOD",
+      "count": 9466,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 31.320560455322266
+    },
+    "16": {
+      "semantic_label": "DDOS_TCP_FLOOD",
+      "count": 9875,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 49.70904541015625
+    },
+    "17": {
+      "semantic_label": "DDOS_UDP_FLOOD",
+      "count": 13953,
+      "contributors": [
+        "client2",
+        "client5"
+      ],
+      "prototype_l2_norm": 19.021930694580078
+    },
+    "18": {
+      "semantic_label": "DDOS_UDP_FRAGMENTATION",
+      "count": 2984,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 31.401256561279297
+    },
+    "19": {
+      "semantic_label": "DICTIONARY_BRUTE_FORCE",
+      "count": 630,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 12.667256355285645
+    },
+    "20": {
+      "semantic_label": "DNS_SPOOFING",
+      "count": 12422,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 12.477518081665039
+    },
+    "21": {
+      "semantic_label": "DOS",
+      "count": 3512,
+      "contributors": [
+        "client1",
+        "client3"
+      ],
+      "prototype_l2_norm": 10.542604446411133
+    },
+    "22": {
+      "semantic_label": "DOS_GOLDENEYE",
+      "count": 721,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 15.426037788391113
+    },
+    "23": {
+      "semantic_label": "DOS_HTTP_FLOOD",
+      "count": 14778,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 13.46574592590332
+    },
+    "24": {
+      "semantic_label": "DOS_HULK",
+      "count": 12139,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 14.176053047180176
+    },
+    "25": {
+      "semantic_label": "DOS_ICMP_FLOOD",
+      "count": 1475,
+      "contributors": [
+        "client5"
+      ],
+      "prototype_l2_norm": 15.161662101745605
+    },
+    "26": {
+      "semantic_label": "DOS_SLOWHTTPTEST",
+      "count": 3660,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 32.3138427734375
+    },
+    "27": {
+      "semantic_label": "DOS_SLOWLORIS",
+      "count": 3769,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 30.5052547454834
+    },
+    "28": {
+      "semantic_label": "DOS_SYN_FLOOD",
+      "count": 4993,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 31.237348556518555
+    },
+    "29": {
+      "semantic_label": "DOS_TCP_FLOOD",
+      "count": 20307,
+      "contributors": [
+        "client2",
+        "client5"
+      ],
+      "prototype_l2_norm": 49.7056999206543
+    },
+    "30": {
+      "semantic_label": "DOS_UDP_FLOOD",
+      "count": 24283,
+      "contributors": [
+        "client2",
+        "client5",
+        "client6"
+      ],
+      "prototype_l2_norm": 19.73941421508789
+    },
+    "31": {
+      "semantic_label": "EXPLOITS",
+      "count": 18724,
+      "contributors": [
+        "client3"
+      ],
+      "prototype_l2_norm": 10.277798652648926
+    },
+    "32": {
+      "semantic_label": "FTP_PATATOR",
+      "count": 4153,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 35.913028717041016
+    },
+    "33": {
+      "semantic_label": "FUZZERS",
+      "count": 12819,
+      "contributors": [
+        "client3"
+      ],
+      "prototype_l2_norm": 11.268866539001465
+    },
+    "34": {
+      "semantic_label": "GENERIC",
+      "count": 2140,
+      "contributors": [
+        "client3"
+      ],
+      "prototype_l2_norm": 10.682464599609375
+    },
+    "35": {
+      "semantic_label": "HEARTBLEED",
+      "count": 8,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 37.52611541748047
+    },
+    "36": {
+      "semantic_label": "INJECTION",
+      "count": 7571,
+      "contributors": [
+        "client1"
+      ],
+      "prototype_l2_norm": 9.505229949951172
+    },
+    "37": {
+      "semantic_label": "MIRAI_GREETH_FLOOD",
+      "count": 3258,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 13.953519821166992
+    },
+    "38": {
+      "semantic_label": "MIRAI_GREIP_FLOOD",
+      "count": 1902,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 14.448366165161133
+    },
+    "39": {
+      "semantic_label": "MIRAI_UDP_PLAIN",
+      "count": 2266,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 31.036954879760742
+    },
+    "40": {
+      "semantic_label": "MITM",
+      "count": 362,
+      "contributors": [
+        "client1"
+      ],
+      "prototype_l2_norm": 11.11571979522705
+    },
+    "41": {
+      "semantic_label": "MITM_ARP_SPOOFING",
+      "count": 14172,
+      "contributors": [
+        "client2",
+        "client5",
+        "client6"
+      ],
+      "prototype_l2_norm": 12.700013160705566
+    },
+    "42": {
+      "semantic_label": "MQTT_DDOS_PUBLISH_FLOOD",
+      "count": 14000,
+      "contributors": [
+        "client5"
+      ],
+      "prototype_l2_norm": 38.27328872680664
+    },
+    "43": {
+      "semantic_label": "MQTT_DOS_CONNECT_FLOOD",
+      "count": 14000,
+      "contributors": [
+        "client5"
+      ],
+      "prototype_l2_norm": 37.00804901123047
+    },
+    "44": {
+      "semantic_label": "MQTT_DOS_PUBLISH_FLOOD",
+      "count": 667,
+      "contributors": [
+        "client5"
+      ],
+      "prototype_l2_norm": 17.879159927368164
+    },
+    "45": {
+      "semantic_label": "MQTT_MALFORMED",
+      "count": 1572,
+      "contributors": [
+        "client5"
+      ],
+      "prototype_l2_norm": 31.53925132751465
+    },
+    "46": {
+      "semantic_label": "PASSWORD",
+      "count": 9233,
+      "contributors": [
+        "client1"
+      ],
+      "prototype_l2_norm": 9.474156379699707
+    },
+    "47": {
+      "semantic_label": "PORT_SCAN",
+      "count": 6377,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 40.495548248291016
+    },
+    "48": {
+      "semantic_label": "RANSOMWARE",
+      "count": 3353,
+      "contributors": [
+        "client1"
+      ],
+      "prototype_l2_norm": 7.878554821014404
+    },
+    "49": {
+      "semantic_label": "RECONNAISSANCE",
+      "count": 5608,
+      "contributors": [
+        "client3"
+      ],
+      "prototype_l2_norm": 10.521490097045898
+    },
+    "50": {
+      "semantic_label": "RECON_HOST_DISCOVERY",
+      "count": 1430,
+      "contributors": [
+        "client2"
+      ],
+      "prototype_l2_norm": 13.031100273132324
+    },
+    "51": {
+      "semantic_label": "RECON_OS_SCAN",
+      "count": 15001,
+      "contributors": [
+        "client2",
+        "client5"
+      ],
+      "prototype_l2_norm": 13.547792434692383
+    },
+    "52": {
+      "semantic_label": "RECON_PING_SWEEP",
+      "count": 69,
+      "contributors": [
+        "client2",
+        "client5"
+      ],
+      "prototype_l2_norm": 14.790124893188477
+    },
+    "53": {
+      "semantic_label": "RECON_PORT_SCAN",
+      "count": 14874,
+      "contributors": [
+        "client2",
+        "client5"
+      ],
+      "prototype_l2_norm": 13.54797649383545
+    },
+    "54": {
+      "semantic_label": "SCANNING",
+      "count": 999,
+      "contributors": [
+        "client1"
+      ],
+      "prototype_l2_norm": 9.594082832336426
+    },
+    "55": {
+      "semantic_label": "SQL_INJECTION",
+      "count": 1010,
+      "contributors": [
+        "client2",
+        "client4",
+        "client6"
+      ],
+      "prototype_l2_norm": 12.510457038879395
+    },
+    "56": {
+      "semantic_label": "SSH_PATATOR",
+      "count": 2253,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 30.00225830078125
+    },
+    "57": {
+      "semantic_label": "UPLOADING_ATTACK",
+      "count": 204,
+      "contributors": [
+        "client2",
+        "client6"
+      ],
+      "prototype_l2_norm": 12.330327033996582
+    },
+    "58": {
+      "semantic_label": "VULNERABILITY_SCAN",
+      "count": 23887,
+      "contributors": [
+        "client2",
+        "client5",
+        "client6"
+      ],
+      "prototype_l2_norm": 12.75654411315918
+    },
+    "59": {
+      "semantic_label": "WEB_BRUTE_FORCE",
+      "count": 1029,
+      "contributors": [
+        "client4"
+      ],
+      "prototype_l2_norm": 15.610325813293457
+    },
+    "60": {
+      "semantic_label": "XSS",
+      "count": 58777,
+      "contributors": [
+        "client1",
+        "client2",
+        "client4",
+        "client6"
+      ],
+      "prototype_l2_norm": 9.546747207641602
+    }
+  },
+  "timestamp": "2026-12-20 20:22:27"
+}

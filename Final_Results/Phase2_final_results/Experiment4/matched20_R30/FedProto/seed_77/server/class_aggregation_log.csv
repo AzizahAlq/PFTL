@@ -1,0 +1,331 @@
+submitted_round,global_id,semantic_label,contributors,num_contributors,total_class_samples,shared_across_clients,timestamp
+0,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:09:43
+0,1,DDoS,client1,1,700,0,2026-12-19T20:09:43
+0,2,PortScan,client1,1,700,0,2026-12-19T20:09:43
+0,3,Bot,client2,1,700,0,2026-12-19T20:09:43
+0,4,FTP-Patator,client2,1,700,0,2026-12-19T20:09:43
+0,5,SSH-Patator,client3,1,700,0,2026-12-19T20:09:43
+0,6,DoS Hulk,client3,1,700,0,2026-12-19T20:09:43
+0,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:09:43
+0,8,DoS slowloris,client4,1,700,0,2026-12-19T20:09:43
+0,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:09:43
+0,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:09:43
+1,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:09:48
+1,1,DDoS,client1,1,700,0,2026-12-19T20:09:48
+1,2,PortScan,client1,1,700,0,2026-12-19T20:09:48
+1,3,Bot,client2,1,700,0,2026-12-19T20:09:48
+1,4,FTP-Patator,client2,1,700,0,2026-12-19T20:09:48
+1,5,SSH-Patator,client3,1,700,0,2026-12-19T20:09:48
+1,6,DoS Hulk,client3,1,700,0,2026-12-19T20:09:48
+1,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:09:48
+1,8,DoS slowloris,client4,1,700,0,2026-12-19T20:09:48
+1,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:09:48
+1,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:09:48
+2,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:09:52
+2,1,DDoS,client1,1,700,0,2026-12-19T20:09:52
+2,2,PortScan,client1,1,700,0,2026-12-19T20:09:52
+2,3,Bot,client2,1,700,0,2026-12-19T20:09:52
+2,4,FTP-Patator,client2,1,700,0,2026-12-19T20:09:52
+2,5,SSH-Patator,client3,1,700,0,2026-12-19T20:09:52
+2,6,DoS Hulk,client3,1,700,0,2026-12-19T20:09:52
+2,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:09:52
+2,8,DoS slowloris,client4,1,700,0,2026-12-19T20:09:52
+2,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:09:52
+2,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:09:52
+3,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:09:55
+3,1,DDoS,client1,1,700,0,2026-12-19T20:09:55
+3,2,PortScan,client1,1,700,0,2026-12-19T20:09:55
+3,3,Bot,client2,1,700,0,2026-12-19T20:09:55
+3,4,FTP-Patator,client2,1,700,0,2026-12-19T20:09:55
+3,5,SSH-Patator,client3,1,700,0,2026-12-19T20:09:55
+3,6,DoS Hulk,client3,1,700,0,2026-12-19T20:09:55
+3,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:09:55
+3,8,DoS slowloris,client4,1,700,0,2026-12-19T20:09:55
+3,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:09:55
+3,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:09:55
+4,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:09:58
+4,1,DDoS,client1,1,700,0,2026-12-19T20:09:58
+4,2,PortScan,client1,1,700,0,2026-12-19T20:09:58
+4,3,Bot,client2,1,700,0,2026-12-19T20:09:58
+4,4,FTP-Patator,client2,1,700,0,2026-12-19T20:09:58
+4,5,SSH-Patator,client3,1,700,0,2026-12-19T20:09:58
+4,6,DoS Hulk,client3,1,700,0,2026-12-19T20:09:58
+4,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:09:58
+4,8,DoS slowloris,client4,1,700,0,2026-12-19T20:09:58
+4,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:09:58
+4,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:09:58
+5,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:01
+5,1,DDoS,client1,1,700,0,2026-12-19T20:10:01
+5,2,PortScan,client1,1,700,0,2026-12-19T20:10:01
+5,3,Bot,client2,1,700,0,2026-12-19T20:10:01
+5,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:01
+5,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:01
+5,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:01
+5,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:01
+5,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:01
+5,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:01
+5,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:01
+6,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:05
+6,1,DDoS,client1,1,700,0,2026-12-19T20:10:05
+6,2,PortScan,client1,1,700,0,2026-12-19T20:10:05
+6,3,Bot,client2,1,700,0,2026-12-19T20:10:05
+6,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:05
+6,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:05
+6,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:05
+6,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:05
+6,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:05
+6,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:05
+6,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:05
+7,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:08
+7,1,DDoS,client1,1,700,0,2026-12-19T20:10:08
+7,2,PortScan,client1,1,700,0,2026-12-19T20:10:08
+7,3,Bot,client2,1,700,0,2026-12-19T20:10:08
+7,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:08
+7,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:08
+7,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:08
+7,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:08
+7,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:08
+7,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:08
+7,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:08
+8,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:11
+8,1,DDoS,client1,1,700,0,2026-12-19T20:10:11
+8,2,PortScan,client1,1,700,0,2026-12-19T20:10:11
+8,3,Bot,client2,1,700,0,2026-12-19T20:10:11
+8,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:11
+8,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:11
+8,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:11
+8,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:11
+8,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:11
+8,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:11
+8,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:11
+9,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:15
+9,1,DDoS,client1,1,700,0,2026-12-19T20:10:15
+9,2,PortScan,client1,1,700,0,2026-12-19T20:10:15
+9,3,Bot,client2,1,700,0,2026-12-19T20:10:15
+9,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:15
+9,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:15
+9,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:15
+9,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:15
+9,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:15
+9,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:15
+9,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:15
+10,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:18
+10,1,DDoS,client1,1,700,0,2026-12-19T20:10:18
+10,2,PortScan,client1,1,700,0,2026-12-19T20:10:18
+10,3,Bot,client2,1,700,0,2026-12-19T20:10:18
+10,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:18
+10,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:18
+10,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:18
+10,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:18
+10,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:18
+10,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:18
+10,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:18
+11,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:21
+11,1,DDoS,client1,1,700,0,2026-12-19T20:10:21
+11,2,PortScan,client1,1,700,0,2026-12-19T20:10:21
+11,3,Bot,client2,1,700,0,2026-12-19T20:10:21
+11,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:21
+11,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:21
+11,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:21
+11,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:21
+11,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:21
+11,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:21
+11,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:21
+12,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:24
+12,1,DDoS,client1,1,700,0,2026-12-19T20:10:24
+12,2,PortScan,client1,1,700,0,2026-12-19T20:10:24
+12,3,Bot,client2,1,700,0,2026-12-19T20:10:24
+12,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:24
+12,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:24
+12,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:24
+12,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:24
+12,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:24
+12,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:24
+12,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:24
+13,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:28
+13,1,DDoS,client1,1,700,0,2026-12-19T20:10:28
+13,2,PortScan,client1,1,700,0,2026-12-19T20:10:28
+13,3,Bot,client2,1,700,0,2026-12-19T20:10:28
+13,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:28
+13,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:28
+13,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:28
+13,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:28
+13,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:28
+13,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:28
+13,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:28
+14,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:32
+14,1,DDoS,client1,1,700,0,2026-12-19T20:10:32
+14,2,PortScan,client1,1,700,0,2026-12-19T20:10:32
+14,3,Bot,client2,1,700,0,2026-12-19T20:10:32
+14,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:32
+14,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:32
+14,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:32
+14,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:32
+14,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:32
+14,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:32
+14,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:32
+15,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:35
+15,1,DDoS,client1,1,700,0,2026-12-19T20:10:35
+15,2,PortScan,client1,1,700,0,2026-12-19T20:10:35
+15,3,Bot,client2,1,700,0,2026-12-19T20:10:35
+15,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:35
+15,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:35
+15,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:35
+15,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:35
+15,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:35
+15,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:35
+15,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:35
+16,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:39
+16,1,DDoS,client1,1,700,0,2026-12-19T20:10:39
+16,2,PortScan,client1,1,700,0,2026-12-19T20:10:39
+16,3,Bot,client2,1,700,0,2026-12-19T20:10:39
+16,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:39
+16,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:39
+16,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:39
+16,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:39
+16,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:39
+16,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:39
+16,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:39
+17,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:42
+17,1,DDoS,client1,1,700,0,2026-12-19T20:10:42
+17,2,PortScan,client1,1,700,0,2026-12-19T20:10:42
+17,3,Bot,client2,1,700,0,2026-12-19T20:10:42
+17,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:42
+17,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:42
+17,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:42
+17,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:42
+17,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:42
+17,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:42
+17,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:42
+18,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:45
+18,1,DDoS,client1,1,700,0,2026-12-19T20:10:45
+18,2,PortScan,client1,1,700,0,2026-12-19T20:10:45
+18,3,Bot,client2,1,700,0,2026-12-19T20:10:45
+18,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:45
+18,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:45
+18,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:45
+18,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:45
+18,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:45
+18,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:45
+18,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:45
+19,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:49
+19,1,DDoS,client1,1,700,0,2026-12-19T20:10:49
+19,2,PortScan,client1,1,700,0,2026-12-19T20:10:49
+19,3,Bot,client2,1,700,0,2026-12-19T20:10:49
+19,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:49
+19,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:49
+19,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:49
+19,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:49
+19,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:49
+19,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:49
+19,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:49
+20,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:54
+20,1,DDoS,client1,1,700,0,2026-12-19T20:10:54
+20,2,PortScan,client1,1,700,0,2026-12-19T20:10:54
+20,3,Bot,client2,1,700,0,2026-12-19T20:10:54
+20,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:54
+20,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:54
+20,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:54
+20,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:54
+20,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:54
+20,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:54
+20,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:54
+21,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:10:57
+21,1,DDoS,client1,1,700,0,2026-12-19T20:10:57
+21,2,PortScan,client1,1,700,0,2026-12-19T20:10:57
+21,3,Bot,client2,1,700,0,2026-12-19T20:10:57
+21,4,FTP-Patator,client2,1,700,0,2026-12-19T20:10:57
+21,5,SSH-Patator,client3,1,700,0,2026-12-19T20:10:57
+21,6,DoS Hulk,client3,1,700,0,2026-12-19T20:10:57
+21,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:10:57
+21,8,DoS slowloris,client4,1,700,0,2026-12-19T20:10:57
+21,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:10:57
+21,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:10:57
+22,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:01
+22,1,DDoS,client1,1,700,0,2026-12-19T20:11:01
+22,2,PortScan,client1,1,700,0,2026-12-19T20:11:01
+22,3,Bot,client2,1,700,0,2026-12-19T20:11:01
+22,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:01
+22,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:01
+22,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:01
+22,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:01
+22,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:01
+22,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:01
+22,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:01
+23,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:04
+23,1,DDoS,client1,1,700,0,2026-12-19T20:11:04
+23,2,PortScan,client1,1,700,0,2026-12-19T20:11:04
+23,3,Bot,client2,1,700,0,2026-12-19T20:11:04
+23,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:04
+23,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:04
+23,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:04
+23,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:04
+23,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:04
+23,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:04
+23,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:04
+24,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:07
+24,1,DDoS,client1,1,700,0,2026-12-19T20:11:07
+24,2,PortScan,client1,1,700,0,2026-12-19T20:11:07
+24,3,Bot,client2,1,700,0,2026-12-19T20:11:07
+24,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:07
+24,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:07
+24,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:07
+24,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:07
+24,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:07
+24,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:07
+24,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:07
+25,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:10
+25,1,DDoS,client1,1,700,0,2026-12-19T20:11:10
+25,2,PortScan,client1,1,700,0,2026-12-19T20:11:10
+25,3,Bot,client2,1,700,0,2026-12-19T20:11:10
+25,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:10
+25,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:10
+25,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:10
+25,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:10
+25,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:10
+25,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:10
+25,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:10
+26,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:13
+26,1,DDoS,client1,1,700,0,2026-12-19T20:11:13
+26,2,PortScan,client1,1,700,0,2026-12-19T20:11:13
+26,3,Bot,client2,1,700,0,2026-12-19T20:11:13
+26,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:13
+26,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:13
+26,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:13
+26,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:13
+26,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:13
+26,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:13
+26,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:13
+27,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:16
+27,1,DDoS,client1,1,700,0,2026-12-19T20:11:16
+27,2,PortScan,client1,1,700,0,2026-12-19T20:11:16
+27,3,Bot,client2,1,700,0,2026-12-19T20:11:16
+27,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:16
+27,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:16
+27,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:16
+27,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:16
+27,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:16
+27,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:16
+27,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:16
+28,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:19
+28,1,DDoS,client1,1,700,0,2026-12-19T20:11:19
+28,2,PortScan,client1,1,700,0,2026-12-19T20:11:19
+28,3,Bot,client2,1,700,0,2026-12-19T20:11:19
+28,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:19
+28,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:19
+28,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:19
+28,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:19
+28,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:19
+28,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:19
+28,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:19
+29,0,BENIGN,"client1,client2,client3,client4,client5",5,3500,1,2026-12-19T20:11:22
+29,1,DDoS,client1,1,700,0,2026-12-19T20:11:22
+29,2,PortScan,client1,1,700,0,2026-12-19T20:11:22
+29,3,Bot,client2,1,700,0,2026-12-19T20:11:22
+29,4,FTP-Patator,client2,1,700,0,2026-12-19T20:11:22
+29,5,SSH-Patator,client3,1,700,0,2026-12-19T20:11:22
+29,6,DoS Hulk,client3,1,700,0,2026-12-19T20:11:22
+29,7,DoS GoldenEye,client4,1,700,0,2026-12-19T20:11:22
+29,8,DoS slowloris,client4,1,700,0,2026-12-19T20:11:22
+29,9,DoS Slowhttptest,client5,1,700,0,2026-12-19T20:11:22
+29,10,Web Attack - Brute Force,client5,1,700,0,2026-12-19T20:11:22

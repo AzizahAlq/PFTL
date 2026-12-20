@@ -1,0 +1,4 @@
+client_id,method,architecture,seed,local_class_id,class_name,precision,recall,f1,support
+client1,PFTL,MLP,512,0,BENIGN,1.0,0.9866666666666667,0.9932885906040269,150
+client1,PFTL,MLP,512,1,DDoS,1.0,1.0,1.0,150
+client1,PFTL,MLP,512,2,PortScan,0.9868421052631579,1.0,0.9933774834437086,150

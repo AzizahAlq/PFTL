@@ -1,0 +1,8 @@
+Method,Records,Complete_Seeds,Missing_Records,Low_F1,Single_Class_Predictions
+standalone,180,30,0,0,Not available
+pftl,156,26,24,0,0 / 156 checked
+fedavg,162,27,18,32,0 / 162 checked
+fedprox,156,26,24,29,0 / 156 checked
+fedclassavg,156,26,24,6,5 / 156 checked
+fedper,156,26,24,12,3 / 156 checked
+fedrep,156,26,24,9,1 / 156 checked

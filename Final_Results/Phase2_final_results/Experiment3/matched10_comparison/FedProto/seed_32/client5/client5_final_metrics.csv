@@ -1,0 +1,2 @@
+seed,client_id,dataset,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,best_round,best_validation_macro_f1,convergence_round,convergence_time_sec,total_experiment_time_sec,average_round_time_sec
+32,client5,CIC-ToN-IoT,0.6916666666666667,0.48930406821119954,0.543033002170973,0.476265192647611,0.8330332768010675,0.6916666666666667,0.7227944904057438,35,0.5149334619096863,43,1313.5749788209796,1525.3241505920887,30.283665446080267

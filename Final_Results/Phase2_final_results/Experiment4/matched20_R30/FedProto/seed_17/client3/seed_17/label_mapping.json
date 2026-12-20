@@ -1,0 +1,12 @@
+{
+  "local_mapping": {
+    "BENIGN": 0,
+    "SSH-Patator": 1,
+    "DoS Hulk": 2
+  },
+  "global_semantic_mapping": {
+    "BENIGN": 0,
+    "SSH-Patator": 5,
+    "DoS Hulk": 6
+  }
+}

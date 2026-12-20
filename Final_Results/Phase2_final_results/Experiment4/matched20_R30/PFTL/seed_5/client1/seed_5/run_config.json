@@ -1,0 +1,51 @@
+{
+    "client_id": "client1",
+    "method": "PFTL",
+    "architecture": "MLP",
+    "seed": 5,
+    "dataset": "/root/PFTL_2/datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000/client01.csv",
+    "classes": [
+        "BENIGN",
+        "DDoS",
+        "PortScan"
+    ],
+    "local_label_mapping": {
+        "BENIGN": 0,
+        "DDoS": 1,
+        "PortScan": 2
+    },
+    "global_semantic_mapping": {
+        "BENIGN": 0,
+        "DDoS": 1,
+        "PortScan": 2
+    },
+    "split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "num_rounds": 30,
+    "epochs_per_round": 1,
+    "total_local_epochs": 30,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "private_adapter_dim": 8,
+    "interface_dim": 8,
+    "epsilon": 0.001,
+    "gamma_global_init": 0.5,
+    "eta": 0.05,
+    "tau": 0.05,
+    "gamma_min": 0.1,
+    "gamma_max": 0.9,
+    "gate_accepts": 5,
+    "gate_rejects": 25,
+    "gate_acceptance_rate": 0.16666666666666666,
+    "final_gamma_global": 0.5018132144589049,
+    "architecture_details": "Dense(64)-BN-Dropout(0.25)-Dense(32)-Adapter(8)-SharedDense(8)-Dense(3 logits)",
+    "classifier": "Dense(3), logits",
+    "loss": "SparseCategoricalCrossentropy(from_logits=True)",
+    "optimizer": "Adam",
+    "clipnorm": 1.0,
+    "preprocessing": "Train-only median imputation + train-only StandardScaler",
+    "communication_measurement": "Serialized client-upload shared-layer payload only"
+}

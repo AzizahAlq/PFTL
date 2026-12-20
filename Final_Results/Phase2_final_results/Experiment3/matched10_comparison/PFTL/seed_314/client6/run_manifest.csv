@@ -1,0 +1,2 @@
+run_id,seed,client_id,method,architecture,dataset,status,rounds_completed,start_timestamp,end_timestamp,error_message
+client6_seed314_8b5a7693576b4dcd8b8ad3a3dbb7707a,314,client6,PFTL,1D-CNN,/root/PFTL_2/datasets/phase_two_datasets/ton_iot_10_virtual_clients/ton_iot_client06.csv,completed,50,2026-12-20T05:19:29.147357+00:00,2026-12-20T05:26:12.747972+00:00,

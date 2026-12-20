@@ -1,0 +1,2 @@
+seed,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,timestamp
+77,0.445,0.4104602521275611,0.5755020751401607,0.375549804342936,0.6985505880044803,0.445,0.42420901789698995,2026-12-20 03:19:39
