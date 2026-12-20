@@ -10,7 +10,6 @@ Personalized Federated Transfer Learning for Intrusion Detection across Networks
 - `phase_two/`: the Docker-extracted source tree, including experiments 1–4 and `Phase2_PFTL_Studies/` (batch runners, fixed protocols, protobuf regeneration scripts, and requirements). Do not substitute files from the older Mac archive without checking the associated run provenance.
 - `phase_three/`: original backup, recovered candidates, alternatives and Phase Two reference sources; these remain separate. See `phase_three/README_RECOVERY.md`.
 - `datasets/`: supplied preparation scripts and limited mapping/manifest files from the earlier local archive. These do not constitute complete datasets and the old disjoint-label maps do not establish the revised 1,000-sample protocol.
-- `legacy_reference/phase_two_mac/`: six prior analysis/collection scripts not present in the Docker source tree, preserved for reference; verify their paths and result schema before use.
 - `Dockerfile.phase2`, `Dockerfile.phase2.dockerignore`, `phase2-entrypoint.sh`: root-level image build and launch files. `Phase2_Docker_Recipe/` retains the original recipe folder, including the original detailed instructions.
 - `SOURCE_COLLECTION_MANIFEST.tsv`, `PHASE_TWO_SOURCE_COMPARISON.tsv`, `COLLECTION_CHECKS.md`: provenance, comparison, and checks.
 
