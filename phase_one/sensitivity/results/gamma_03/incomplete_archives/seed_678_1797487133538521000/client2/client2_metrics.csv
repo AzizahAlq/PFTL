@@ -1,0 +1,2 @@
+timestamp,method,dataset,seed,client,round,phase,acc,prec_macro,rec_macro,f1_macro,prec_weighted,rec_weighted,f1_weighted,prec0,rec0,f10,prec1,rec1,f11,tn,fp,fn,tp
+2026-12-17 08:57:00,pftl_gamma_0.3,CIC-BCCC-NRC-2024,678,client2,0,local_after_training,0.872917,0.877007,0.872917,0.872571,0.877007,0.872917,0.872571,0.837736,0.925,0.879208,0.916279,0.820833,0.865934,2220,180,430,1970

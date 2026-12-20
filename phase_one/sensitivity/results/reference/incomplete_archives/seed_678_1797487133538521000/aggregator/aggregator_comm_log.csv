@@ -1,0 +1,4 @@
+round,client_id,bytes_received,num_samples,round_duration_sec,timestamp
+0,client6,263,19600,,2026-12-17 08:57:00
+0,client1,263,22400,,2026-12-17 08:57:00
+0,client2,263,22400,,2026-12-17 08:57:00

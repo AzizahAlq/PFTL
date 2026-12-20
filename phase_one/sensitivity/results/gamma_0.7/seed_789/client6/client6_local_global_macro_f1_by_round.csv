@@ -1,0 +1,9 @@
+timestamp,method,dataset,seed,client,round,local_macro_f1,global_macro_f1
+2026-12-17 12:42:33,pftl_gamma_0.7,CICIDS-2017,789,client6,1,0.320409,0.320857
+2026-12-17 12:42:35,pftl_gamma_0.7,CICIDS-2017,789,client6,2,0.323026,0.32341
+2026-12-17 12:42:36,pftl_gamma_0.7,CICIDS-2017,789,client6,3,0.323406,0.322062
+2026-12-17 12:42:38,pftl_gamma_0.7,CICIDS-2017,789,client6,4,0.33946,0.334549
+2026-12-17 12:42:39,pftl_gamma_0.7,CICIDS-2017,789,client6,5,0.349432,0.344514
+2026-12-17 12:42:41,pftl_gamma_0.7,CICIDS-2017,789,client6,6,0.405475,0.392024
+2026-12-17 12:42:42,pftl_gamma_0.7,CICIDS-2017,789,client6,7,0.433693,0.424539
+2026-12-17 12:42:44,pftl_gamma_0.7,CICIDS-2017,789,client6,8,0.454192,0.44999

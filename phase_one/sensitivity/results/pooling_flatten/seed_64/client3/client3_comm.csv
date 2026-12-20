@@ -1,0 +1,9 @@
+timestamp,method,dataset,seed,client,round,bytes_sent,bytes_recv,rtt_sec,train_time_sec,server_round_after
+2026-12-17 09:59:07,pftl_gamma_0.3,CIC-IoT-2023,64,client3,0,263,343,1.002018,1.150408,1
+2026-12-17 09:59:08,pftl_gamma_0.3,CIC-IoT-2023,64,client3,1,263,343,1.003789,0.3369,2
+2026-12-17 09:59:10,pftl_gamma_0.3,CIC-IoT-2023,64,client3,2,263,343,1.005961,0.250866,3
+2026-12-17 09:59:11,pftl_gamma_0.3,CIC-IoT-2023,64,client3,3,263,343,1.003341,0.244033,4
+2026-12-17 09:59:13,pftl_gamma_0.3,CIC-IoT-2023,64,client3,4,263,343,1.00673,0.265441,5
+2026-12-17 09:59:14,pftl_gamma_0.3,CIC-IoT-2023,64,client3,5,263,343,1.006641,0.245697,6
+2026-12-17 09:59:16,pftl_gamma_0.3,CIC-IoT-2023,64,client3,6,263,343,1.006648,0.245945,7
+2026-12-17 09:59:17,pftl_gamma_0.3,CIC-IoT-2023,64,client3,7,263,343,1.00654,0.241054,8
