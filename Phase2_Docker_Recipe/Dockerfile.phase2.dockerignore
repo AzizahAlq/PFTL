@@ -37,3 +37,14 @@
 **/*.zip
 **/*.tar.gz
 **/*.log
+
+!phase2-entrypoint.sh
+
+# Exception: bundle the small Experiment 4 dataset and its verified fixed splits so that
+# "phase2-run table4" reproduces the Experiment 4 table without any mounts.
+!datasets/
+!datasets/phase_two_datasets/
+!datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000/
+!datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000/**
+!phase_two/Experiment4/splits_revised1000_fixed42/
+!phase_two/Experiment4/splits_revised1000_fixed42/**

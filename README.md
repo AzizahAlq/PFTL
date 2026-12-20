@@ -1,5 +1,14 @@
 # Personalized Federated Transfer Learning (PFTL)
 
+
+## Reproduce Table 13 (Experiment 4) with one command
+
+```bash
+docker run --rm azizhalq/pftl-phase2 phase2-run table4
+```
+
+See `Phase2_Docker_Recipe/README_Docker.md` for details and for building the image.
+
 Research code accompanying the manuscript:
 
 **Personalized Federated Transfer Learning for Intrusion Detection across Networks with Heterogeneous Feature Spaces, Model Architectures, and Label Spaces**

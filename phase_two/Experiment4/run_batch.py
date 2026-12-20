@@ -136,6 +136,8 @@ def main():
     # Check TF GPU visibility before spending rental time.
     if os.getenv("ALLOW_CPU_SMOKE") == "1" and a.rounds == 1:
         print("Local one-round smoke test enabled", flush=True)
+    elif os.getenv("PFTL_ALLOW_CPU") == "1":
+        print("CPU execution enabled (PFTL_ALLOW_CPU=1); results may differ slightly from GPU runs", flush=True)
     else:
         subprocess.run([sys.executable,"-c","import tensorflow as tf; assert tf.config.list_physical_devices('GPU'), 'No TensorFlow GPU visible'; print('TensorFlow GPU OK')"],check=True)
     for seed in seeds:

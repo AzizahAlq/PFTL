@@ -1,4 +1,26 @@
-# PFTL Phase Two — GPU image build recipe
+# PFTL Phase Two — Docker image
+
+## Quick start: regenerate Table 13 (Experiment 4) with one command
+
+The published image bundles the code, pinned environments (TensorFlow 2.16.2,
+Keras 3.3.3), the Experiment 4 data and the fixed splits. No mounts are needed.
+
+```bash
+docker pull azizhalq/pftl-phase2
+docker run --rm azizhalq/pftl-phase2 phase2-run 4 verify     # check split hashes
+docker run --rm azizhalq/pftl-phase2 phase2-run table4       # train + build table
+```
+
+`phase2-run table4` trains PFTL and FedProto with the 20 paper seeds and 30
+rounds, then prints and writes `table_exp4.csv`, `table_exp4.tex` and
+`paired_test_exp4.csv`. Add `--gpus all` on an NVIDIA host. Without a GPU it
+runs on CPU (about 35 minutes on an 8-core laptop outside Docker; slower under
+emulation). To keep the outputs, mount a folder: `-v "$PWD/out:/results"`.
+CPU and GPU results agree closely but are not bit-identical.
+
+---
+
+## Building the image yourself
 
 This package is a build recipe, not an already-built image. It deliberately uses
 your latest validated local source folders, rather than older archived code versions.
@@ -16,7 +38,7 @@ Build on a machine with Docker (for example Docker Desktop on the Mac).
 Do not install a Docker daemon inside the existing rented container.
 
 ```bash
-cd "$HOME/Desktop/PFTL_2"
+cd /path/to/PFTL_2
 docker buildx build --platform linux/amd64 --load \
   -f Dockerfile.phase2 -t pftl-phase2:tf2.16.2 .
 ```
@@ -53,7 +75,7 @@ docker run --rm --gpus all --shm-size=8g \
   pftl-phase2:tf2.16.2 phase2-run 2 all --seed 123 --rounds 1 --tag gpu_smoke --execute --resume
 ```
 
-For full Experiment 2 (40 rounds, 30 seeds), omit the runner arguments:
+For full Experiment 2 (40 rounds; the paper uses the first 20 seeds), omit the runner arguments:
 
 ```bash
 docker run --rm --gpus all --shm-size=8g \
