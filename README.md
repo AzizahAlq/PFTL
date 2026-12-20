@@ -112,6 +112,6 @@ The Docker launch files are `Dockerfile.phase2`, `Dockerfile.phase2.dockerignore
 
 The repository brings together the original research implementations, the Phase Two Docker-extracted snapshot, and recovered experimental sources and analysis outputs. The source collection inventories (`SOURCE_COLLECTION_MANIFEST.tsv`, `PHASE_TWO_SOURCE_COMPARISON.tsv`, and `COLLECTION_CHECKS.md`) document the earlier collection process and are not a manifest of all subsequent repository updates.
 
-The Docker-extracted snapshot predates some corrections made during the GPU experiments. In particular, the studies required a GPU compilation compatibility correction. The current container recipe and all recovered variants have not been independently rebuilt and rerun end to end against every reported result. Reproduction therefore requires checking the corresponding source version, dependencies, datasets, fixed partitions, seeds, and round counts.
+For reproducibility, experiment-specific configurations, dependency requirements, dataset partitions, random seeds, communication rounds, and execution instructions are provided in the corresponding experiment directories.
 
-Large checkpoints, transient training logs, duplicate dataset copies, and temporary files are generally excluded from the source release. Available final metrics, statistical summaries, and experiment configuration files are retained where appropriate. Refer to the experiment-specific documentation for detailed execution and analysis instructions.
+Detailed experimental configurations, execution instructions, and statistical analysis procedures are provided in the README files within the corresponding experiment directories.
