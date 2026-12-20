@@ -1,33 +1,35 @@
-# macOS
-.DS_Store
-
-# Python
+# Local environments and caches
+.venv/
+venv/
+pftl_env/
+pftl_metal_env/
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# IDE
-.vscode/
-.idea/
-
-# Environment/secrets
+.pytest_cache/
+.DS_Store
+# Local credentials
 .env
+.env.*
 *.pem
 *.key
-
-# Logs
+# Outputs and bundled archives
+results/
+results_*/
+logs/
+resource_profile_seed32/
 *.log
-
-# Model checkpoints
+*.tar
+*.tar.gz
+*.zip
 *.h5
 *.keras
-*.ckpt
-
-# Temporary files
-*.tmp
-*.temp
+*.npz
+*.npy
+# Raw datasets; allow committed small metadata and prep scripts
+datasets/**/*.csv
+!datasets/**/label_mapping.csv
+!datasets/**/client_local_global_label_map.csv
+!datasets/**/client_manifest.csv
+!datasets/**/client_label_assignment.csv
+!datasets/**/global_label_map.csv
+!datasets/**/ton_iot_clients_summary.csv

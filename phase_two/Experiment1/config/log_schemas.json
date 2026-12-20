@@ -1,0 +1,87 @@
+{
+  "final_metrics.csv": [
+    "method",
+    "client",
+    "seed",
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "macro_f1",
+    "weighted_precision",
+    "weighted_recall",
+    "weighted_f1",
+    "status"
+  ],
+  "epoch_metrics.csv": [
+    "method",
+    "client",
+    "seed",
+    "round",
+    "epoch",
+    "split",
+    "loss",
+    "accuracy",
+    "macro_f1"
+  ],
+  "per_class_metrics.csv": [
+    "method",
+    "client",
+    "seed",
+    "global_id",
+    "local_id",
+    "semantic_label",
+    "precision",
+    "recall",
+    "f1",
+    "support"
+  ],
+  "communication.csv": [
+    "method",
+    "client",
+    "seed",
+    "round",
+    "upload_payload_bytes",
+    "download_payload_bytes",
+    "total_payload_bytes"
+  ],
+  "runtime.csv": [
+    "method",
+    "client",
+    "seed",
+    "round",
+    "train_seconds",
+    "communication_seconds",
+    "evaluation_seconds"
+  ],
+  "gate_decisions.csv": [
+    "method",
+    "client",
+    "seed",
+    "round",
+    "candidate",
+    "local_macro_f1",
+    "candidate_macro_f1",
+    "delta_macro_f1",
+    "accepted",
+    "gamma_local",
+    "gamma_global"
+  ],
+  "prototype_metrics.csv": [
+    "method",
+    "client",
+    "seed",
+    "round",
+    "global_id",
+    "count",
+    "prototype_loss",
+    "prototype_l2_norm"
+  ],
+  "run_status.csv": [
+    "method",
+    "client",
+    "seed",
+    "status",
+    "exit_code",
+    "log_path"
+  ]
+}

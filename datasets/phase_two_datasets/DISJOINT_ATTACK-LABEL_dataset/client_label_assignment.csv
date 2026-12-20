@@ -1,0 +1,16 @@
+client,architecture,label,global_class_id,label_type
+client01,MLP,BENIGN,0,shared_benign
+client01,MLP,DDoS,1,client_unique_attack
+client01,MLP,PortScan,2,client_unique_attack
+client02,CNN,BENIGN,0,shared_benign
+client02,CNN,Bot,3,client_unique_attack
+client02,CNN,FTP-Patator,4,client_unique_attack
+client03,LSTM,BENIGN,0,shared_benign
+client03,LSTM,SSH-Patator,5,client_unique_attack
+client03,LSTM,DoS Hulk,6,client_unique_attack
+client04,Transformer,BENIGN,0,shared_benign
+client04,Transformer,DoS GoldenEye,7,client_unique_attack
+client04,Transformer,DoS slowloris,8,client_unique_attack
+client05,MLP,BENIGN,0,shared_benign
+client05,MLP,DoS Slowhttptest,9,client_unique_attack
+client05,MLP,Web Attack - Brute Force,10,client_unique_attack
