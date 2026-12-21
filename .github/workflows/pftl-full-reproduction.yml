@@ -1,0 +1,33 @@
+
+name: PFTL Full Experimental Reproduction
+
+on:
+  workflow_dispatch:
+
+jobs:
+  reproduce-table:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+
+    steps:
+      - name: Pull Docker image
+        run: docker pull azizhalq/pftl-phase2:latest
+
+      - name: Prepare results directory
+        run: mkdir -p results
+
+      - name: Run Experiment 4
+        run: |
+          docker run --rm \
+            --shm-size=2g \
+            -v "$PWD/results:/results" \
+            azizhalq/pftl-phase2:latest \
+            phase2-run table4
+
+      - name: Save results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Experiment4-Results
+          path: results/
+          retention-days: 30
