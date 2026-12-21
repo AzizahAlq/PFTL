@@ -1,0 +1,32 @@
+FROM python:3.10-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    MPLBACKEND=Agg \
+    PFTL_ALLOW_CPU=1 \
+    CUDA_VISIBLE_DEVICES=-1
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends bash libgomp1 && \
+    rm -rf /var/lib/apt/lists/*
+
+WORKDIR /opt/PFTL_2
+
+COPY phase_two/Experiment4/requirements_experiment4.txt /tmp/requirements.txt
+
+RUN python -m venv /opt/venvs/aligned && \
+    /opt/venvs/aligned/bin/python -m pip install --upgrade pip && \
+    /opt/venvs/aligned/bin/python -m pip install --no-cache-dir -r /tmp/requirements.txt && \
+    /opt/venvs/aligned/bin/python -m pip check
+
+COPY phase_two/Experiment4 /opt/PFTL_2/phase_two/Experiment4
+
+COPY datasets/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000 /data/phase_two_datasets/DISJOINT_ATTACK-LABEL_dataset_1000
+
+COPY phase2-entrypoint.sh /usr/local/bin/phase2-run
+
+RUN chmod 755 /usr/local/bin/phase2-run && \
+    PATH="/opt/venvs/aligned/bin:$PATH" bash phase_two/Experiment4/regenerate_proto.sh && \
+    mkdir -p /data /splits /results
+
+CMD ["bash"]
